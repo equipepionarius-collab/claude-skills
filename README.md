@@ -1,6 +1,6 @@
 # Claude Skills by Pionarius
 
-**Practical skills for Claude Code and Claude: SEO, GEO (getting cited by ChatGPT, Perplexity and AI Overviews), WordPress content, and checking third-party skills before you install them.**
+**Practical skills for Claude Code and Claude: SEO, GEO (getting cited by ChatGPT, Perplexity and AI Overviews), WordPress content, on-brand visual content (posts, carousels, stories), and checking third-party skills before you install them.**
 
 Built and used every day at [Pionarius](https://pionarius.com), an AI consulting and training firm in France that has trained 547+ people on AI since 2023. Every skill is plain `SKILL.md`: no scripts, no API keys, nothing that runs on your machine.
 
@@ -16,6 +16,11 @@ English versions live in [`skills/`](skills). French versions live in [`skills-f
 | [`skill-security-check`](skills/skill-security-check/SKILL.md) | Reviews a skill, plugin or MCP server before install: hidden instructions, key theft, exfiltration, shady install scripts. Verdict in one line | Someone shares a skill in a reel, a tweet or a comment |
 | [`prepare-clear`](skills/prepare-clear/SKILL.md) | Saves rules, state and deadlines to a file before you type `/clear`, with the exact sentence to resume | You want a fresh context without losing the plan |
 | [`prepare-compact`](skills/prepare-compact/SKILL.md) | Tidies and archives the tracking file before you type `/compact`, so no instruction or deadline is lost | A long session is getting heavy |
+| [`brand-visual-content-machine`](skills/brand-visual-content-machine/SKILL.md) | Interviews you on your industry, brand guidelines and favorite visuals, then builds a full visual content machine: 12 to 20 on-brand templates, 10 social and web formats, built-in AI, PNG, PDF and batch exports | You want on-brand posts, carousels and stories without a designer |
+| [`brand-sheet-builder`](skills/brand-sheet-builder/SKILL.md) | Interviews you and writes a one-page brand sheet (voice, audiences, banned words, real figures, colors, typefaces, logo, photo style) plus a block of rules to paste into any AI prompt | Your brand rules live in people's heads, or every tool writes off-brand |
+| [`carousel-copywriter`](skills/carousel-copywriter/SKILL.md) | Turns an article or notes into a carousel script, page by page, in your voice, with no invented figures, in a "SLIDE N" format design tools can read | You have a good article and want a carousel from it |
+| [`post-visual-brief`](skills/post-visual-brief/SKILL.md) | Picks the right visual type, format and template for one post, writes every field ready to paste, and finds a royalty-free photo with its license | The post text is approved and you need the visual fast |
+| [`inspiration-to-templates`](skills/inspiration-to-templates/SKILL.md) | Analyzes visuals you like and turns them into 12 to 20 named, on-brand templates, without copying anyone | You have screenshots you love and want your own template system |
 
 ## Install
 
@@ -48,6 +53,8 @@ cp -r claude-skills/skills/* ~/.claude/skills/
 Use seo-content to refresh https://yoursite.com/blog/your-post
 Run seo-geo-audit on https://yoursite.com
 Run skill-security-check on https://github.com/someone/some-skill before I install it
+Use brand-visual-content-machine to build my visual content machine
+Use carousel-copywriter to turn this article into a 7-page LinkedIn carousel: [paste]
 ```
 
 ## How these skills behave
