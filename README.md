@@ -1,6 +1,6 @@
 # Claude Skills by Pionarius
 
-**Practical skills for Claude Code and Claude: SEO, GEO (getting cited by ChatGPT, Perplexity and AI Overviews), WordPress content, on-brand visual content (posts, carousels, stories), and checking third-party skills before you install them.**
+**Practical skills for Claude Code and Claude: SEO, GEO (getting cited by ChatGPT, Perplexity and AI Overviews), WordPress content, on-brand visual content (posts, carousels, short videos), business decisions, project management, HR, compliance (Qualiopi, AI policy), and checking third-party skills before you install them.**
 
 Built and used every day at [Pionarius](https://pionarius.com), an AI consulting and training firm in France that has trained 547+ people on AI since 2023. Every skill is plain `SKILL.md`: no scripts, no API keys, nothing that runs on your machine.
 
@@ -21,6 +21,13 @@ English versions live in [`skills/`](skills). French versions live in [`skills-f
 | [`carousel-copywriter`](skills/carousel-copywriter/SKILL.md) | Turns an article or notes into a carousel script, page by page, in your voice, with no invented figures, in a "SLIDE N" format design tools can read | You have a good article and want a carousel from it |
 | [`post-visual-brief`](skills/post-visual-brief/SKILL.md) | Picks the right visual type, format and template for one post, writes every field ready to paste, and finds a royalty-free photo with its license | The post text is approved and you need the visual fast |
 | [`inspiration-to-templates`](skills/inspiration-to-templates/SKILL.md) | Analyzes visuals you like and turns them into 12 to 20 named, on-brand templates, without copying anyone | You have screenshots you love and want your own template system |
+| [`decision-council`](skills/decision-council/SKILL.md) | Puts a business idea or big decision in front of 5 expert advisors who debate, then gives one verdict, the killer risk and the cheapest 7-day test | You want an honest answer, not AI flattery |
+| [`project-manager-assistant`](skills/project-manager-assistant/SKILL.md) | 31 project documents over 7 phases: charter, schedule, meetings, dashboard, risk register, minutes, lessons learned | You run projects without a PMO |
+| [`hr-assistant`](skills/hr-assistant/SKILL.md) | 24 HR missions over 8 domains, drafted from your own rules: recruiting, onboarding, employee questions, absences, departures | You have no HR team, or a busy one |
+| [`weekly-news-briefing`](skills/weekly-news-briefing/SKILL.md) | A sourced weekly news deck on any topic, one slide per theme, built to run as a scheduled task | You want a Monday briefing without reading 40 tabs |
+| [`qualiopi-evidence-builder`](skills/qualiopi-evidence-builder/SKILL.md) | For French training providers: maps each course to the Qualiopi indicators, drafts missing evidence and prepares the audit, checking the current version of the standard first | Your Qualiopi audit is coming |
+| [`ai-usage-policy`](skills/ai-usage-policy/SKILL.md) | Writes your internal AI usage policy: approved tools, allowed and banned uses, data never to paste, GDPR and EU AI Act points, a one-page staff summary | Your team uses AI with no written rules |
+| [`reels-content-planner`](skills/reels-content-planner/SKILL.md) | A hook bank, 30 short-video briefs with shots and captions, and a 72-hour test-and-double-down routine | You post Reels or TikToks one idea at a time |
 
 ## Install
 
@@ -66,7 +73,7 @@ Use carousel-copywriter to turn this article into a 7-page LinkedIn carousel: [p
 
 ## Credits
 
-`seo-content` adapts `blog-refresher`, `seo-title-optimization` and `customer-journey` from [Illyism/seo-skills](https://github.com/Illyism/seo-skills) (MIT). `seo-geo-audit` draws on [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo), [Auriti-Labs/geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill) and [every-app/open-seo](https://github.com/every-app/open-seo) (MIT). `skill-security-check` follows the attack categories of [NVIDIA/SkillSpector](https://github.com/NVIDIA/skillspector) (Apache-2.0).
+`seo-content` adapts `blog-refresher`, `seo-title-optimization` and `customer-journey` from [Illyism/seo-skills](https://github.com/Illyism/seo-skills) (MIT). `seo-geo-audit` draws on [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo), [Auriti-Labs/geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill) and [every-app/open-seo](https://github.com/every-app/open-seo) (MIT). `decision-council` draws on the LLM Council method (Andrej Karpathy, adapted by Ole Lehmann) and [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) (MIT). `skill-security-check` follows the attack categories of [NVIDIA/SkillSpector](https://github.com/NVIDIA/skillspector) (Apache-2.0).
 
 ## License
 
