@@ -1,7 +1,7 @@
 {
   "name": "pionarius-skills",
-  "version": "1.1.0",
-  "description": "SEO, GEO (AI search visibility), WordPress content, on-brand visual content and skill-security skills for Claude Code and Claude.",
+  "version": "1.2.0",
+  "description": "SEO, GEO, WordPress content, on-brand visual content, short videos, business decisions, project management, HR, compliance and skill-security skills for Claude Code and Claude.",
   "author": {
     "name": "Pionarius",
     "url": "https://pionarius.com"
@@ -20,6 +20,13 @@
     "social-media",
     "carousel",
     "branding",
-    "content-design"
+    "content-design",
+    "project-management",
+    "hr",
+    "qualiopi",
+    "ai-policy",
+    "reels",
+    "decision-making",
+    "news-briefing"
   ]
 }
