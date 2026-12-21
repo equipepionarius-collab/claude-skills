@@ -32,6 +32,39 @@ English versions live in [`skills/`](skills). French versions live in [`skills-f
 | [`accounting-firm-assistant`](skills/accounting-firm-assistant/SKILL.md) | For accounting firms in France: finds missing documents, proposes bank reconciliations, drafts client reminders and prepares the year-end meeting, from Pennylane, Qonto, MyUnisoft, Agicap or plain exports. Every entry waits for human approval (French: [`assistant-cabinet-comptable`](skills-fr/assistant-cabinet-comptable/SKILL.md)) | Closing season is coming and the team spends its days chasing receipts |
 | [`research-phd-assistant`](skills/research-phd-assistant/SKILL.md) | Interviews you, then helps with the research question, Scopus and Web of Science search strings, Zotero, IMRaD outline, journal choice and replies to reviewers, with a verification status on every reference | You are writing a thesis or a paper and cannot afford an invented citation |
 
+### Sales and daily work
+
+Each one starts with a short interview, then works. They write drafts: nothing is sent, bought or changed without your approval.
+
+| Skill | French version | What it does | Use it when |
+|---|---|---|---|
+| [`account-research-brief`](skills/account-research-brief/SKILL.md) | [`fiche-compte-prospect`](skills-fr/fiche-compte-prospect/SKILL.md) | A one-page brief on a company: news, public statements, website review, three openings tied to evidence | You have a call or meeting tomorrow |
+| [`lead-list-builder`](skills/lead-list-builder/SKILL.md) | [`liste-prospects-verifiee`](skills-fr/liste-prospects-verifiee/SKILL.md) | Builds a sourced list for a defined market, or cleans and checks a file you already have, with a status on every row | You need to cover a market (for people showing interest now, use `prospect-hunter`) |
+| [`outbound-sequence-writer`](skills/outbound-sequence-writer/SKILL.md) | [`sequence-prospection`](skills-fr/sequence-prospection/SKILL.md) | A 4-message sequence by email and LinkedIn for a contact you have already identified, built on one researched fact | You know who to write to and want it to sound human |
+| [`objection-handler`](skills/objection-handler/SKILL.md) | [`reponse-objections`](skills-fr/reponse-objections/SKILL.md) | Finds what is behind an objection, prepares a truthful answer, builds a team library, plays the tough buyer | You keep hearing "too expensive" |
+| [`call-companion`](skills/call-companion/SKILL.md) | [`compagnon-appel-client`](skills-fr/compagnon-appel-client/SKILL.md) | Preparation sheet, reminder text, notes, same-day follow-up and an honest call analysis | Calls go well but nothing happens after |
+| [`sales-deck-builder`](skills/sales-deck-builder/SKILL.md) | [`presentation-commerciale`](skills-fr/presentation-commerciale/SKILL.md) | An 8-slide story for one customer, plus a page your contact can forward | Your contact must convince someone you will not meet |
+| [`competitor-watch`](skills/competitor-watch/SKILL.md) | [`veille-concurrents`](skills-fr/veille-concurrents/SKILL.md) | Comparison table, one battlecard per competitor and a short monthly update | You lose deals and are not sure why |
+| [`crm-keeper`](skills/crm-keeper/SKILL.md) | [`gardien-crm`](skills-fr/gardien-crm/SKILL.md) | Turns notes and emails into clean CRM updates, finds duplicates and forgotten deals, asks before writing | Nobody trusts the CRM |
+| [`sales-data-analyst`](skills/sales-data-analyst/SKILL.md) | [`analyste-ventes`](skills-fr/analyste-ventes/SKILL.md) | Answers one business question from a sales export, calculated with code | You have the export but not the answer |
+| [`daily-brief-assistant`](skills/daily-brief-assistant/SKILL.md) | [`brief-du-jour`](skills-fr/brief-du-jour/SKILL.md) | A one-screen morning brief from calendar, messages and tasks, and a five-line close | Your day starts in five different apps |
+| [`inbox-triage`](skills/inbox-triage/SKILL.md) | [`tri-boite-mail`](skills-fr/tri-boite-mail/SKILL.md) | Sorts the inbox, drafts replies in your voice, handles unsubscribes, flags suspicious emails | You open the same email three times |
+| [`newsletter-editor`](skills/newsletter-editor/SKILL.md) | [`redacteur-newsletter`](skills-fr/redacteur-newsletter/SKILL.md) | Promise, content plan, subject lines, issue and list hygiene | You want a newsletter you can really keep up |
+| [`knowledge-base-assistant`](skills/knowledge-base-assistant/SKILL.md) | [`base-connaissances-ia`](skills-fr/base-connaissances-ia/SKILL.md) | Inventory, clean-up, answering rules and a 20-question test for a document assistant | Your AI assistant answers wrong from your documents |
+| [`phone-agent-designer`](skills/phone-agent-designer/SKILL.md) | [`agent-telephonique-ia`](skills-fr/agent-telephonique-ia/SKILL.md) | Script, transfer rules, 20 test calls and a launch plan, before you pick a platform | You miss calls and are thinking about an AI agent |
+
+### Sales agents
+
+Five subagents for Claude Code, installed with the plugin or copied to `~/.claude/agents/`. They work alone, and follow the skills above when those are installed.
+
+| Agent | French version | Role |
+|---|---|---|
+| [`sales-team-lead`](agents/sales-team-lead.md) | [`chef-equipe-commerciale`](agents-fr/chef-equipe-commerciale.md) | Plans the mission and checks the work of the other four |
+| [`prospect-researcher`](agents/prospect-researcher.md) | [`chercheur-prospects`](agents-fr/chercheur-prospects.md) | Finds and checks companies and contacts |
+| [`outreach-writer`](agents/outreach-writer.md) | [`redacteur-prospection`](agents-fr/redacteur-prospection.md) | Writes messages from that research |
+| [`call-analyst`](agents/call-analyst.md) | [`analyste-appels`](agents-fr/analyste-appels.md) | Turns calls into notes, follow-ups and coaching |
+| [`pipeline-keeper`](agents/pipeline-keeper.md) | [`gardien-pipeline`](agents-fr/gardien-pipeline.md) | Keeps the CRM clean and reads the figures |
+
 ## Install
 
 **Claude Code, with the skills CLI** (all skills, or pick one):
@@ -62,6 +95,7 @@ cp -r claude-skills/skills/* ~/.claude/skills/
 ```
 Use seo-content to refresh https://yoursite.com/blog/your-post
 Run seo-geo-audit on https://yoursite.com
+Use account-research-brief to prepare my meeting with [company]
 Run skill-security-check on https://github.com/someone/some-skill before I install it
 Use brand-visual-content-machine to build my visual content machine
 Use carousel-copywriter to turn this article into a 7-page LinkedIn carousel: [paste]
