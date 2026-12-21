@@ -30,6 +30,7 @@ English versions live in [`skills/`](skills). French versions live in [`skills-f
 | [`reels-content-planner`](skills/reels-content-planner/SKILL.md) | A hook bank, 30 short-video briefs with shots and captions, and a 72-hour test-and-double-down routine | You post Reels or TikToks one idea at a time |
 | [`prospect-hunter`](skills/prospect-hunter/SKILL.md) | One agent instead of three: studies the sector, the competitors and live interest signals, then returns a scored prospect list with a drafted message for each person | You want to contact people who already care about your subject, not a cold list |
 | [`accounting-firm-assistant`](skills/accounting-firm-assistant/SKILL.md) | For accounting firms in France: finds missing documents, proposes bank reconciliations, drafts client reminders and prepares the year-end meeting, from Pennylane, Qonto, MyUnisoft, Agicap or plain exports. Every entry waits for human approval (French: [`assistant-cabinet-comptable`](skills-fr/assistant-cabinet-comptable/SKILL.md)) | Closing season is coming and the team spends its days chasing receipts |
+| [`research-phd-assistant`](skills/research-phd-assistant/SKILL.md) | Interviews you, then helps with the research question, Scopus and Web of Science search strings, Zotero, IMRaD outline, journal choice and replies to reviewers, with a verification status on every reference | You are writing a thesis or a paper and cannot afford an invented citation |
 
 ## Install
 
