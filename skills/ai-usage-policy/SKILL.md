@@ -1,6 +1,6 @@
 ---
 name: ai-usage-policy
-description: Write a company's internal AI usage policy in plain language: approved tools, allowed and banned uses, data never to paste, human review, plus the GDPR and EU AI Act points to check, a one-page summary for staff and a rollout plan.
+description: "Write a company's internal AI usage policy in plain language: approved tools, allowed and banned uses, data never to paste, human review, plus the GDPR and EU AI Act points to check, a one-page summary for staff and a rollout plan."
 ---
 
 # AI usage policy

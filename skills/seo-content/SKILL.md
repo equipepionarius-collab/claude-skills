@@ -1,6 +1,6 @@
 ---
 name: seo-content
-description: Content SEO in one skill: refresh an article to outrank competitors, rewrite SEO titles and meta descriptions, map the questions customers ask. Use to improve an article, fix SEO titles or decide what to write next.
+description: "Content SEO in one skill: refresh an article to outrank competitors, rewrite SEO titles and meta descriptions, map the questions customers ask. Use to improve an article, fix SEO titles or decide what to write next."
 ---
 
 # Content SEO
