@@ -1,6 +1,6 @@
 ---
 name: qualiopi-evidence-builder
-description: For French training providers: map each training course to the Qualiopi quality indicators, list the evidence an auditor expects, draft the missing documents and prepare the audit. Checks the current version of the standard first.
+description: "For French training providers: map each training course to the Qualiopi quality indicators, list the evidence an auditor expects, draft the missing documents and prepare the audit. Checks the current version of the standard first."
 ---
 
 # Qualiopi evidence builder

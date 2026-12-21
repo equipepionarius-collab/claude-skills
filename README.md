@@ -28,6 +28,7 @@ English versions live in [`skills/`](skills). French versions live in [`skills-f
 | [`qualiopi-evidence-builder`](skills/qualiopi-evidence-builder/SKILL.md) | For French training providers: maps each course to the Qualiopi indicators, drafts missing evidence and prepares the audit, checking the current version of the standard first | Your Qualiopi audit is coming |
 | [`ai-usage-policy`](skills/ai-usage-policy/SKILL.md) | Writes your internal AI usage policy: approved tools, allowed and banned uses, data never to paste, GDPR and EU AI Act points, a one-page staff summary | Your team uses AI with no written rules |
 | [`reels-content-planner`](skills/reels-content-planner/SKILL.md) | A hook bank, 30 short-video briefs with shots and captions, and a 72-hour test-and-double-down routine | You post Reels or TikToks one idea at a time |
+| [`prospect-hunter`](skills/prospect-hunter/SKILL.md) | One agent instead of three: studies the sector, the competitors and live interest signals, then returns a scored prospect list with a drafted message for each person | You want to contact people who already care about your subject, not a cold list |
 
 ## Install
 

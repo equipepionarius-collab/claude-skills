@@ -1,6 +1,6 @@
 ---
 name: reels-content-planner
-description: Plan a month of short videos (Reels, TikTok, Shorts): a hook bank, 30 video briefs with shots and captions, a trial-reels testing routine and a 72-hour review that doubles down on what works.
+description: "Plan a month of short videos (Reels, TikTok, Shorts): a hook bank, 30 video briefs with shots and captions, a trial-reels testing routine and a 72-hour review that doubles down on what works."
 ---
 
 # Reels content planner

@@ -1,6 +1,6 @@
 ---
 name: preuves-qualiopi
-description: Pour les organismes de formation : relier chaque formation aux indicateurs Qualiopi, lister les preuves attendues par l'auditeur, rédiger les documents manquants et préparer l'audit. Vérifie d'abord la version en vigueur du référentiel.
+description: "Pour les organismes de formation : relier chaque formation aux indicateurs Qualiopi, lister les preuves attendues par l'auditeur, rédiger les documents manquants et préparer l'audit. Vérifie d'abord la version en vigueur du référentiel."
 ---
 
 # Preuves Qualiopi

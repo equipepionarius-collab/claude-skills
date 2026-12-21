@@ -1,6 +1,6 @@
 ---
 name: planificateur-reels
-description: Planifier un mois de vidéos courtes (Reels, TikTok, Shorts) : banque d'accroches, 30 fiches vidéo avec plans et légendes, routine de test des reels d'essai et bilan à 72 h pour miser sur ce qui marche.
+description: "Planifier un mois de vidéos courtes (Reels, TikTok, Shorts) : banque d'accroches, 30 fiches vidéo avec plans et légendes, routine de test des reels d'essai et bilan à 72 h pour miser sur ce qui marche."
 ---
 
 # Planificateur de reels

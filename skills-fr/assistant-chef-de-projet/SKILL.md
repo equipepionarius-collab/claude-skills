@@ -1,6 +1,6 @@
 ---
 name: assistant-chef-de-projet
-description: Boîte à outils du chef de projet en PME : 31 missions en 7 temps (cadrer, planifier, animer les réunions, suivre, anticiper les risques, rendre compte, clôturer). Claude prépare les documents, l'utilisateur garde la main.
+description: "Boîte à outils du chef de projet en PME : 31 missions en 7 temps (cadrer, planifier, animer les réunions, suivre, anticiper les risques, rendre compte, clôturer). Claude prépare les documents, l'utilisateur garde la main."
 ---
 
 # Assistant chef de projet
