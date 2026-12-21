@@ -1,8 +1,8 @@
 # Claude Skills by Pionarius
 
-**Practical skills for Claude Code and Claude: SEO, GEO (getting cited by ChatGPT, Perplexity and AI Overviews), WordPress content, on-brand visual content (posts, carousels, short videos), business decisions, project management, HR, compliance (Qualiopi, AI policy), and checking third-party skills before you install them.**
+**Practical skills for Claude Code and Claude: SEO, GEO (getting cited by ChatGPT, Perplexity and AI Overviews), WordPress content, on-brand visual content (posts, carousels, short videos), business decisions, finance, project management, HR, compliance (Qualiopi, AI policy), and checking third-party skills before you install them.**
 
-Built and used every day at [Pionarius](https://pionarius.com), an AI consulting and training firm in France that has trained 547+ people on AI since 2023. Every skill is plain `SKILL.md`: no scripts, no API keys, nothing that runs on your machine.
+Built and used every day at [Pionarius](https://pionarius.com), an AI consulting and training firm in France that has trained 547+ people on AI since 2023. Every skill is plain `SKILL.md`: no bundled scripts, no API keys. The finance skills ask Claude to write and run its own calculation code in your session.
 
 English versions live in [`skills/`](skills). French versions live in [`skills-fr/`](skills-fr).
 
@@ -64,6 +64,25 @@ Five subagents for Claude Code, installed with the plugin or copied to `~/.claud
 | [`outreach-writer`](agents/outreach-writer.md) | [`redacteur-prospection`](agents-fr/redacteur-prospection.md) | Writes messages from that research |
 | [`call-analyst`](agents/call-analyst.md) | [`analyste-appels`](agents-fr/analyste-appels.md) | Turns calls into notes, follow-ups and coaching |
 | [`pipeline-keeper`](agents/pipeline-keeper.md) | [`gardien-pipeline`](agents-fr/gardien-pipeline.md) | Keeps the CRM clean and reads the figures |
+
+### Finance
+
+Each one starts with an interview. Calculations are never guessed: Claude writes and runs code (or builds live spreadsheet formulas), and checks it first on the test case given in the skill. Drafts only: a person approves every entry, payment, filing and decision.
+
+| Skill | French version | What it does | Use it when |
+|---|---|---|---|
+| [`budget-forecast`](skills/budget-forecast/SKILL.md) | [`budget-previsions`](skills-fr/budget-previsions/SKILL.md) | Budget by drivers, revenue forecast, three scenarios, sensitivity, and how reliable past forecasts were | You need next year's budget, or a forecast a bank will question |
+| [`cash-working-capital`](skills/cash-working-capital/SKILL.md) | [`tresorerie-bfr`](skills-fr/tresorerie-bfr/SKILL.md) | 13-week cash plan, runway, working capital, late customers, supplier payments, loan schedule | Sales are fine but the bank account is not |
+| [`pricing-profitability`](skills/pricing-profitability/SKILL.md) | [`rentabilite-prix-couts`](skills-fr/rentabilite-prix-couts/SKILL.md) | Margin per product or customer, break-even, price and volume variances, price tests, cost cuts | You want to know what really earns money before touching a price |
+| [`finance-reporting`](skills/finance-reporting/SKILL.md) | [`reporting-financier`](skills-fr/reporting-financier/SKILL.md) | Monthly report, KPI dashboard, board pack or investor update from the same checked figures | The board meets next week |
+| [`month-end-close-controls`](skills/month-end-close-controls/SKILL.md) | [`cloture-controle-interne`](skills-fr/cloture-controle-interne/SKILL.md) | Close calendar, reconciliations, accruals, control matrix and audit file, for in-house teams | Closing takes ten days, or an audit is coming |
+| [`payroll-tax-compliance`](skills/payroll-tax-compliance/SKILL.md) | [`paie-fiscalite-conformite`](skills-fr/paie-fiscalite-conformite/SKILL.md) | Payroll cost, hires, VAT and tax to set aside, deadline calendar, with official rates checked live and a professional review | You plan to hire, or tax dates keep surprising you |
+| [`purchasing-inventory`](skills/purchasing-inventory/SKILL.md) | [`achats-fournisseurs-stocks`](skills-fr/achats-fournisseurs-stocks/SKILL.md) | Spending map, savings, negotiation prep, reorder points, slow stock | Cash is stuck in stock and contracts renew by themselves |
+| [`fundraising-valuation`](skills/fundraising-valuation/SKILL.md) | [`levee-valorisation`](skills-fr/levee-valorisation/SKILL.md) | Valuation range, dilution, deck, data room, target screening, investor relations | You are raising, selling or buying |
+| [`subscription-cohorts`](skills/subscription-cohorts/SKILL.md) | [`abonnements-cohortes`](skills-fr/abonnements-cohortes/SKILL.md) | MRR bridge, churn, retention by cohort, lifetime value and payback, one definition per metric | Customers subscribe, and some leave |
+| [`cfo-copilot`](skills/cfo-copilot/SKILL.md) | [`appui-daf`](skills-fr/appui-daf/SKILL.md) | Business case, capital allocation, risk register, finance process fixes, one-page decision note | A decision commits serious money |
+
+For investment banking, equity research and fund administration, see Anthropic's own [financial-services](https://github.com/anthropics/financial-services) agents (Apache-2.0). Nothing here is copied from them.
 
 ## Install
 
