@@ -1,6 +1,6 @@
 ---
 name: message-storybrand
-description: Réécrire le message d'une page d'accueil, d'un pitch ou d'une offre avec le cadre StoryBrand (Donald Miller) après un entretien guidé : le client est le héros, tu es le guide. À utiliser quand le site parle de toi au lieu du client.
+description: "Réécrire le message d'une page d'accueil, d'un pitch ou d'une offre avec le cadre StoryBrand (Donald Miller) après un entretien guidé : le client est le héros, tu es le guide. À utiliser quand le site parle de toi au lieu du client."
 ---
 
 # Message clair, cadre StoryBrand (Donald Miller)

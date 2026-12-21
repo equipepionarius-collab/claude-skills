@@ -1,5 +1,5 @@
 ---
-name: "verif-skill-securite"
+name: verif-skill-securite
 description: "Contrôle de sécurité d'un skill, plugin ou serveur MCP externe AVANT installation : instructions cachées, vol de clés, exfiltration, scripts douteux. Verdict Installer / Précautions / Ne pas installer."
 ---
 

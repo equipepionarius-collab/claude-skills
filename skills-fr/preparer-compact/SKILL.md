@@ -1,5 +1,5 @@
 ---
-name: "preparer-compact"
+name: preparer-compact
 description: "Quand l'utilisateur écrit /compact, « compacte » ou « fais le ménage » dans n'importe quelle conversation : ranger, archiver le fait et ne garder que l'utile avant qu'il tape /compact."
 ---
 

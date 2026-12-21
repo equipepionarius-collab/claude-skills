@@ -1,6 +1,6 @@
 ---
 name: bouche-a-oreille-contagious
-description: Trouver des idées de contenus et de campagnes que les gens partagent, avec les 6 leviers STEPPS de Jonah Berger (Contagious), après un entretien guidé. À utiliser pour attirer l'attention sans budget pub.
+description: "Trouver des idées de contenus et de campagnes que les gens partagent, avec les 6 leviers STEPPS de Jonah Berger (Contagious), après un entretien guidé. À utiliser pour attirer l'attention sans budget pub."
 ---
 
 # Faire parler de soi, leviers STEPPS (Jonah Berger)

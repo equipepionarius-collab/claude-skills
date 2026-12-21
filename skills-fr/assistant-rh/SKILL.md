@@ -1,6 +1,6 @@
 ---
 name: assistant-rh
-description: Assistant RH pour petites équipes : 8 domaines et 24 missions (recruter, accueillir, répondre aux salariés, réunions, formation, absences, échéancier, départs), rédigées à partir des règles et documents de l'entreprise.
+description: "Assistant RH pour petites équipes : 8 domaines et 24 missions (recruter, accueillir, répondre aux salariés, réunions, formation, absences, échéancier, départs), rédigées à partir des règles et documents de l'entreprise."
 ---
 
 # Assistant RH

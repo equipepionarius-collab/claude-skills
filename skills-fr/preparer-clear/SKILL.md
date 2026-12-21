@@ -1,5 +1,5 @@
 ---
-name: "preparer-clear"
+name: preparer-clear
 description: "Quand l'utilisateur écrit /clear, « clear » ou « on repart à zéro » dans n'importe quelle conversation : tout sauvegarder dans un fichier d'état pour pouvoir reprendre après une remise à zéro."
 ---
 

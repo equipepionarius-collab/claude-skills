@@ -1,6 +1,6 @@
 ---
 name: charte-ia-entreprise
-description: Rédiger la charte d'usage de l'IA d'une entreprise en langage clair : outils autorisés, usages permis et interdits, données à ne jamais saisir, relecture humaine, points RGPD et AI Act à vérifier, synthèse d'une page et plan de déploiement.
+description: "Rédiger la charte d'usage de l'IA d'une entreprise en langage clair : outils autorisés, usages permis et interdits, données à ne jamais saisir, relecture humaine, points RGPD et AI Act à vérifier, synthèse d'une page et plan de déploiement."
 ---
 
 # Charte IA d'entreprise

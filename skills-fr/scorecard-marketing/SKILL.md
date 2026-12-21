@@ -1,6 +1,6 @@
 ---
 name: scorecard-marketing
-description: Concevoir un quiz-diagnostic qui génère des prospects qualifiés, selon la méthode Scorecard Marketing de Daniel Priestley, après un entretien guidé. À utiliser pour remplacer un PDF « 10 astuces » qui ne convertit pas.
+description: "Concevoir un quiz-diagnostic qui génère des prospects qualifiés, selon la méthode Scorecard Marketing de Daniel Priestley, après un entretien guidé. À utiliser pour remplacer un PDF « 10 astuces » qui ne convertit pas."
 ---
 
 # Quiz-diagnostic qui qualifie les prospects (Daniel Priestley)

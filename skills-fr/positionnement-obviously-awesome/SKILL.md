@@ -1,6 +1,6 @@
 ---
 name: positionnement-obviously-awesome
-description: Trouver ou corriger le positionnement d'une offre avec la méthode d'April Dunford (Obviously Awesome) après un entretien guidé : pour qui, contre quoi, pourquoi toi. À utiliser quand une offre est floue, copiable ou se vend mal.
+description: "Trouver ou corriger le positionnement d'une offre avec la méthode d'April Dunford (Obviously Awesome) après un entretien guidé : pour qui, contre quoi, pourquoi toi. À utiliser quand une offre est floue, copiable ou se vend mal."
 ---
 
 # Positionnement, méthode Obviously Awesome (April Dunford)

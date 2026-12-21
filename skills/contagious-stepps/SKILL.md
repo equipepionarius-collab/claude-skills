@@ -1,6 +1,6 @@
 ---
 name: contagious-stepps
-description: Find content and campaign ideas people share, with Jonah Berger's six STEPPS levers (Contagious), after a guided interview. Use to get attention without an ad budget.
+description: "Find content and campaign ideas people share, with Jonah Berger's six STEPPS levers (Contagious), after a guided interview. Use to get attention without an ad budget."
 ---
 
 # Getting talked about with STEPPS (Jonah Berger)

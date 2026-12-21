@@ -1,6 +1,6 @@
 ---
 name: seo-contenus
-description: SEO des contenus d'un site, en un seul skill : rafraîchir un article pour dépasser les concurrents, réécrire titres et méta descriptions, cartographier les questions que se posent les clients. Utiliser pour améliorer un article, des titres SEO ou choisir quoi écrire.
+description: "SEO des contenus d'un site, en un seul skill : rafraîchir un article pour dépasser les concurrents, réécrire titres et méta descriptions, cartographier les questions que se posent les clients. Utiliser pour améliorer un article, des titres SEO ou choisir quoi écrire."
 ---
 
 # SEO des contenus

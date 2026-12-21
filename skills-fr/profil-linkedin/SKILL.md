@@ -1,6 +1,6 @@
 ---
 name: profil-linkedin
-description: Réécrire un profil LinkedIn pour attirer les bons clients, après un entretien guidé. À utiliser pour clarifier son offre, rédiger sa section À propos ou transformer ses expériences en études de cas.
+description: "Réécrire un profil LinkedIn pour attirer les bons clients, après un entretien guidé. À utiliser pour clarifier son offre, rédiger sa section À propos ou transformer ses expériences en études de cas."
 ---
 
 # Profil LinkedIn qui attire les bons clients

@@ -1,5 +1,5 @@
 ---
-name: "audit-seo-geo"
+name: audit-seo-geo
 description: "Audit SEO + GEO (Google, ChatGPT, Perplexity, Claude, AI Overviews) d'un site ou d'une page sans rien installer : score /100, 3 actions prioritaires, correctifs prêts à coller."
 ---
 

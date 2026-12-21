@@ -1,6 +1,6 @@
 ---
 name: prospection-predictable-revenue
-description: Construire une prospection par e-mail à froid qui obtient des réponses, selon Predictable Revenue (Aaron Ross et Marylou Tyler), après un entretien guidé. À utiliser pour écrire des e-mails courts qui demandent la bonne personne au lieu de pitcher.
+description: "Construire une prospection par e-mail à froid qui obtient des réponses, selon Predictable Revenue (Aaron Ross et Marylou Tyler), après un entretien guidé. À utiliser pour écrire des e-mails courts qui demandent la bonne personne au lieu de pitcher."
 ---
 
 # Prospection à froid prévisible (Aaron Ross et Marylou Tyler)

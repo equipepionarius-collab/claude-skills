@@ -1,6 +1,6 @@
 ---
 name: obviously-awesome-positioning
-description: Find or fix an offer's positioning with April Dunford's method (Obviously Awesome) after a guided interview: for whom, against what, why you. Use when an offer is vague, easy to copy or hard to sell.
+description: "Find or fix an offer's positioning with April Dunford's method (Obviously Awesome) after a guided interview: for whom, against what, why you. Use when an offer is vague, easy to copy or hard to sell."
 ---
 
 # Positioning with the Obviously Awesome method (April Dunford)

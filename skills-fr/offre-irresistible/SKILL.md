@@ -1,6 +1,6 @@
 ---
 name: offre-irresistible
-description: Construire une offre que l'on n'ose pas refuser, avec l'équation de valeur d'Alex Hormozi ($100M Offers), après un entretien guidé. À utiliser pour vendre plus cher en donnant plus, au lieu de baisser le prix.
+description: "Construire une offre que l'on n'ose pas refuser, avec l'équation de valeur d'Alex Hormozi ($100M Offers), après un entretien guidé. À utiliser pour vendre plus cher en donnant plus, au lieu de baisser le prix."
 ---
 
 # Offre irrésistible, méthode $100M Offers (Alex Hormozi)

@@ -1,6 +1,6 @@
 ---
 name: anti-default
-description: Avoid the average, predictable pick AI reaches for first in copy, ideas, names, slogans or visuals, after a few questions on context. Use when output feels "too generic", "seen it before" or "typical AI".
+description: "Avoid the average, predictable pick AI reaches for first in copy, ideas, names, slogans or visuals, after a few questions on context. Use when output feels \"too generic\", \"seen it before\" or \"typical AI\"."
 ---
 
 # Anti-default

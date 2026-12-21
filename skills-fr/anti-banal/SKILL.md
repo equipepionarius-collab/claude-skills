@@ -1,6 +1,6 @@
 ---
 name: anti-banal
-description: Éviter le choix moyen et prévisible que l'IA propose en premier pour un texte, une idée, un nom, un slogan ou un visuel, après quelques questions sur le contexte. À utiliser quand un résultat est « trop générique », « déjà vu » ou « typiquement IA ».
+description: "Éviter le choix moyen et prévisible que l'IA propose en premier pour un texte, une idée, un nom, un slogan ou un visuel, après quelques questions sur le contexte. À utiliser quand un résultat est « trop générique », « déjà vu » ou « typiquement IA »."
 ---
 
 # Anti-banal

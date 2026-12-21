@@ -1,6 +1,6 @@
 ---
 name: storybrand-messaging
-description: Rewrite a homepage, pitch or offer message with Donald Miller's StoryBrand framework after a guided interview: the customer is the hero, you are the guide. Use when a site talks about the company instead of the customer.
+description: "Rewrite a homepage, pitch or offer message with Donald Miller's StoryBrand framework after a guided interview: the customer is the hero, you are the guide. Use when a site talks about the company instead of the customer."
 ---
 
 # Clear messaging with StoryBrand (Donald Miller)

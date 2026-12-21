@@ -1,6 +1,6 @@
 ---
 name: predictable-revenue-outbound
-description: Build cold email outreach that gets replies, following Predictable Revenue (Aaron Ross and Marylou Tyler), after a guided interview. Use to write short emails that ask for the right person instead of pitching.
+description: "Build cold email outreach that gets replies, following Predictable Revenue (Aaron Ross and Marylou Tyler), after a guided interview. Use to write short emails that ask for the right person instead of pitching."
 ---
 
 # Predictable cold outreach (Aaron Ross and Marylou Tyler)

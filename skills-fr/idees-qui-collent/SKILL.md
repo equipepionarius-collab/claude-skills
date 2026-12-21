@@ -1,6 +1,6 @@
 ---
 name: idees-qui-collent
-description: Rendre un message, un pitch ou une formation mémorable avec les 6 principes de Chip et Dan Heath (Made to Stick), après un entretien guidé. À utiliser quand un message est juste mais s'oublie.
+description: "Rendre un message, un pitch ou une formation mémorable avec les 6 principes de Chip et Dan Heath (Made to Stick), après un entretien guidé. À utiliser quand un message est juste mais s'oublie."
 ---
 
 # Un message dont on se souvient (Chip et Dan Heath)

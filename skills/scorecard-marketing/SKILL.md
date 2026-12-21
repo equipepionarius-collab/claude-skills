@@ -1,6 +1,6 @@
 ---
 name: scorecard-marketing
-description: Design a diagnostic quiz that generates qualified leads, following Daniel Priestley's Scorecard Marketing method, after a guided interview. Use to replace a "10 tips" PDF that does not convert.
+description: "Design a diagnostic quiz that generates qualified leads, following Daniel Priestley's Scorecard Marketing method, after a guided interview. Use to replace a \"10 tips\" PDF that does not convert."
 ---
 
 # A lead-qualifying scorecard quiz (Daniel Priestley)

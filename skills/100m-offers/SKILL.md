@@ -1,6 +1,6 @@
 ---
 name: 100m-offers
-description: Build an offer people feel stupid saying no to, with Alex Hormozi's value equation ($100M Offers), after a guided interview. Use to charge more by giving more, instead of cutting the price.
+description: "Build an offer people feel stupid saying no to, with Alex Hormozi's value equation ($100M Offers), after a guided interview. Use to charge more by giving more, instead of cutting the price."
 ---
 
 # An irresistible offer with $100M Offers (Alex Hormozi)

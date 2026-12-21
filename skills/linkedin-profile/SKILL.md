@@ -1,6 +1,6 @@
 ---
 name: linkedin-profile
-description: Rewrite a LinkedIn profile to attract the right clients, after a guided interview. Use to clarify an offer, write the About section or turn past roles into case studies.
+description: "Rewrite a LinkedIn profile to attract the right clients, after a guided interview. Use to clarify an offer, write the About section or turn past roles into case studies."
 ---
 
 # A LinkedIn profile that attracts the right clients

@@ -1,6 +1,6 @@
 ---
 name: made-to-stick
-description: Make a message, pitch or training memorable with Chip and Dan Heath's six principles (Made to Stick), after a guided interview. Use when a message is right but gets forgotten.
+description: "Make a message, pitch or training memorable with Chip and Dan Heath's six principles (Made to Stick), after a guided interview. Use when a message is right but gets forgotten."
 ---
 
 # A message people remember (Chip and Dan Heath)
