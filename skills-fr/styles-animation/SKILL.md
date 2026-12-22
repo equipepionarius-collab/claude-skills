@@ -33,6 +33,8 @@ Poser les questions, puis attendre. Si l'utilisateur répond « vas-y », avance
 
 Proposer 2 styles avec une raison chacun, puis 1 choix final.
 
+**Style retenu pour Pionarius : isométrique.** À prendre par défaut pour ses posts animés, sans reposer la question du style : bureaux, dossiers et étapes d'un processus vus de haut, ce que le cabinet montre le plus. Couleurs : bleu marine #162660, cobalt #0062FC, blanc chaud #FAFAF8, 3 teintes par volume. Un autre style seulement si la demande le nomme. Pour une autre marque, choisir dans le tableau.
+
 **Repères visuels**, à recopier dans le brief pour que le style se reconnaisse :
 
 | Style | Ce qui le rend reconnaissable |
