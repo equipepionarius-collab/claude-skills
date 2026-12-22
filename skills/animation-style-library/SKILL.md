@@ -33,6 +33,8 @@ Ask, then wait. If the user says "go", continue with assumptions written at the 
 
 Propose 2 styles with one reason each, then 1 final choice.
 
+**Style kept for Pionarius: isometric.** Use it by default for its animated posts, without asking about the style again: offices, files and process steps seen from above, which is what the firm shows most. Colours: navy #162660, cobalt #0062FC, warm white #FAFAF8, 3 tones per volume. Use another style only if the request names it. For any other brand, choose from the table.
+
 **Visual cues**, to copy into the brief so that the style is recognisable:
 
 | Style | What makes it recognisable |
