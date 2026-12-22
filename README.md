@@ -93,6 +93,23 @@ Each one starts with an interview. Calculations are never guessed: Claude writes
 
 For investment banking, equity research and fund administration, see Anthropic's own [financial-services](https://github.com/anthropics/financial-services) agents (Apache-2.0). Nothing here is copied from them.
 
+### Working with AI and winning clients
+
+Each one starts with a short interview. Prices, dates and connectors are checked at the source, and nothing is sent, bought or deleted for you.
+
+| Skill | French version | What it does | Use it when |
+|---|---|---|---|
+| [`clear-instructions`](skills/clear-instructions/SKILL.md) | [`consignes-claires`](skills-fr/consignes-claires/SKILL.md) | Diagnoses why an instruction fails, rewrites it in 6 parts, cleans old rules and tests before and after | Claude stops early, asks too often or misses the point |
+| [`agent-builder-roadmap`](skills/agent-builder-roadmap/SKILL.md) | [`construire-un-agent`](skills-fr/construire-un-agent/SKILL.md) | 15 steps and 3 gates from idea to daily use, starting with "is it really an agent?" | You want to build, buy or teach AI agents |
+| [`connect-tools-to-claude`](skills/connect-tools-to-claude/SKILL.md) | [`brancher-outils-claude`](skills-fr/brancher-outils-claude/SKILL.md) | Compares 6 ways to connect a software, from official connector to screen control, then installs and tests with minimal rights | Someone says "our software cannot be connected" |
+| [`ai-stack-audit`](skills/ai-stack-audit/SKILL.md) | [`tri-outils-ia`](skills-fr/tri-outils-ia/SKILL.md) | Scores every AI subscription on use, value, uniqueness and data, with savings and an exit plan | AI tools pile up |
+| [`private-dictation-setup`](skills/private-dictation-setup/SKILL.md) | [`dictee-vocale-privee`](skills-fr/dictee-vocale-privee/SKILL.md) | Chooses and sets up voice dictation that runs on your computer, with a real accuracy test | You dictate confidential text or want to drop a subscription |
+| [`sell-the-benefit`](skills/sell-the-benefit/SKILL.md) | [`vendre-le-benefice`](skills-fr/vendre-le-benefice/SKILL.md) | Turns features into what changes for the customer, puts a figure on the problem, rewrites emails, quotes and pages | Buyers answer "too expensive" |
+| [`software-replacement-case`](skills/software-replacement-case/SKILL.md) | [`remplacer-un-logiciel`](skills-fr/remplacer-un-logiciel/SKILL.md) | Counts the 3-year cost and risks of replacing paid software with an in-house AI-built tool | A renewal is coming, or someone promises big savings |
+| [`profile-visit-follow-up`](skills/profile-visit-follow-up/SKILL.md) | [`suivi-visites-linkedin`](skills-fr/suivi-visites-linkedin/SKILL.md) | Reads LinkedIn views and reactions, picks up to 5 companies a week, drafts messages that never sound like tracking | People look at your profile but nobody writes |
+| [`pilot-programme-scout`](skills/pilot-programme-scout/SKILL.md) | [`chercheur-programmes-pilotes`](skills-fr/chercheur-programmes-pilotes/SKILL.md) | Finds public calls, experiments, labels and catalogues, checks them at the source, prepares the application | You want references, funding or visibility |
+| [`ai-culture-workshop`](skills/ai-culture-workshop/SKILL.md) | [`atelier-culture-ia`](skills-fr/atelier-culture-ia/SKILL.md) | Agenda, original cards and facilitator guide for a 2 h 30 team workshop on AI | A team needs a shared view before training |
+
 ## Install
 
 **Claude Code, with the skills CLI** (all skills, or pick one):
