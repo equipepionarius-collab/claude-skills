@@ -7,7 +7,11 @@ description: "Design a search system over thousands of documents that gives the 
 
 No model reads 15,000 files at once. A search engine finds the passages, and the model answers from them. Cleaning the files is most of the work.
 
-If the collection is under about a hundred clean pages, stop here and use a simple project or a shared folder.
+Choose the right level first:
+
+- **Under about a hundred clean pages**: a simple AI project is enough. Stop here.
+- **In between**: try an AI project first, with the real questions. Some assistants switch to search on their own when the project grows ([Claude does on paid plans](https://support.claude.com/en/articles/11473015-retrieval-augmented-generation-rag-for-projects)). Continue only if the test fails or if access rights differ between people.
+- **Thousands of files, or different access rights**: follow this whole skill.
 
 ## Start: the interview
 
@@ -15,7 +19,7 @@ Ask one block per message and wait. If the user says "go", continue with assumpt
 
 **Block 1. The need**
 1. Who searches, for what decision, and how long does it take now?
-2. Give 30 real questions, with the right document when it is known.
+2. Give 30 real questions, with the right document when it is known. If there are none yet, start with 10 and collect the rest during a week from the people who search.
 
 **Block 2. The documents**
 3. How many, which formats, how many scans, tables, plans, languages?
@@ -27,7 +31,9 @@ Ask one block per message and wait. If the user says "go", continue with assumpt
 
 ## 1. Clean before indexing
 
-Take a sample of 100 files. Count duplicates, old versions, unreadable scans, missing dates. Estimate the full effort from that sample. Agree on a rule to decide which version is valid.
+1. **On every file, by script**: number, formats, sizes, identical copies (same hash), near-identical names ("v2", "final", "copy"). A sample cannot see duplicates: with 3,000 copies among 15,000 files, a draw of 100 shows none about 9 times out of 10.
+2. **On 100 random files, by eye**: unreadable scans, tables, missing dates, outdated documents. The result is an order of magnitude: 10% of 100 files means roughly between 5 and 18%.
+3. Estimate the full effort, then agree on a rule to decide which version is valid.
 
 ## 2. The chain
 
@@ -40,7 +46,7 @@ Take a sample of 100 files. Count duplicates, old versions, unreadable scans, mi
 
 ## 3. Choose the solution
 
-Compare three: the search already included in the current office suite, a ready-made service, a custom build. For each: hosting country, data retention, access rights, cost at the real volume, exit. The first that passes the test wins.
+Compare three: the search already included in the current office suite, a ready-made service, a custom build. For each: hosting country, data retention, access rights, cost at the real volume, exit. Give all three the same test and keep the cheapest, maintenance included, among those that pass.
 
 ## 4. Test
 
@@ -52,7 +58,7 @@ Compare three: the search already included in the current office suite, a ready-
 | Honest silence | Does it say "not found" when nothing exists? |
 | Rights | Does a person without access get nothing? |
 
-Use the 30 questions plus 10 with no answer in the files. A single leak of a restricted document blocks the launch.
+Use the 30 questions plus 10 with no answer in the files. Set the pass mark before the test. A starting point to discuss: right passage 27 out of 30, right answer with right source 25 out of 30, honest silence 9 out of 10. For each failure, note the step at fault: reading, splitting, search or answer. A single leak of a restricted document blocks the launch.
 
 ## Deliver
 

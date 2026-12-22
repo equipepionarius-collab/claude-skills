@@ -20,7 +20,8 @@ Reprendre ce qui est déjà connu. Poser un bloc par message et attendre. Si l'u
 4. Quel canal marche déjà : recommandation, mail, téléphone, LinkedIn, événements ?
 
 **Bloc 3. Les limites**
-5. Budget, heures par semaine, pays, qui envoie et qui appelle ?
+5. Budget, heures par semaine, coût d'une heure, pays, qui envoie et qui appelle ?
+6. Marge d'une vente moyenne, et combien de rendez-vous pour une vente ?
 
 ## 1. Dessiner la chaîne
 
@@ -38,15 +39,22 @@ Choisir un outil par étape, ou aucun. Vérifier le prix et les conditions sur l
 
 ## 2. Vérifier la loi et les règles
 
-Les règles changent : lire la page à jour de la CNIL. En France, la prospection par mail entre professionnels est en général possible sans accord préalable si le message concerne le métier de la personne, si elle est informée de l'utilisation de ses données et si elle peut s'opposer facilement. Les adresses privées suivent des règles plus strictes. Beaucoup de plateformes, dont LinkedIn, limitent la collecte et les messages automatiques : lire leurs conditions.
+Les règles changent : lire la page à jour de la CNIL. En France, la prospection par mail entre professionnels est en général possible sans accord préalable si le message concerne le métier de la personne, si elle est informée de l'utilisation de ses données et si elle peut s'opposer facilement et gratuitement à chaque envoi. Une adresse générique d'entreprise (contact@, info@) n'est pas soumise à ces règles selon la CNIL. Source : [CNIL, prospection par courrier électronique](https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique). Les adresses privées suivent des règles plus strictes. Beaucoup de plateformes, dont LinkedIn, limitent la collecte et les messages automatiques : lire leurs conditions.
 
 ## 3. Calculer
 
-Coût par rendez-vous = (outils + heures × coût horaire) ÷ rendez-vous tenus. Comparer avec la marge d'une vente moyenne. Montrer la version prudente.
+- Coût par rendez-vous = (outils + heures × coût horaire) ÷ rendez-vous tenus.
+- Coût par client = coût par rendez-vous × rendez-vous nécessaires pour une vente. C'est ce chiffre, et lui seul, que l'on compare avec la marge d'une vente.
+
+Exemple fictif : 60 € d'outils et 20 h à 50 € donnent 1 060 €. Avec 2 rendez-vous tenus, 530 € par rendez-vous. À une vente pour 5 rendez-vous, 2 650 € par client. Sans aucun rendez-vous, le coût par rendez-vous n'existe pas : noter la dépense totale.
+
+Montrer la version prudente. Si l'utilisateur ne connaît pas ses taux, écrire l'hypothèse et la corriger après l'essai.
 
 ## 4. Essayer deux semaines
 
 Une cible, un signal, 30 entreprises, un canal, deux messages. Décider avant de commencer ce qui compte comme une réussite. Puis garder, changer une seule chose ou arrêter.
+
+Trente entreprises servent à régler la chaîne, pas à la juger. Même si 5 % des contacts donnent un rendez-vous, on a environ une chance sur cinq de n'en obtenir aucun sur 30. Au bout de deux semaines, regarder les réponses, les objections et le temps passé. Attendre une centaine de contacts avant de conclure qu'un canal ne marche pas.
 
 ## Livrer
 
