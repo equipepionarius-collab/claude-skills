@@ -79,7 +79,6 @@ The need in one sentence, the recommended offer and why, the quote line by line,
 ## Rules
 
 - No invented price: without a given rate, deliver the durations and leave the price empty.
-
 - Recommend the smallest offer that meets the need.
 - No promise of autonomy without practice time.
 - Do not present a project as training to obtain funding.

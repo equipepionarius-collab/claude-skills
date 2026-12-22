@@ -79,7 +79,6 @@ Le besoin en une phrase, l'offre recommandée et sa raison, le devis ligne par l
 ## Règles
 
 - Aucun prix inventé : sans tarif donné, livrer les durées et laisser le prix vide.
-
 - Recommander la plus petite offre qui répond au besoin.
 - Pas de promesse d'autonomie sans temps de pratique.
 - Ne pas présenter un projet comme une formation pour obtenir un financement.
