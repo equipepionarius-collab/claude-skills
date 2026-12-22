@@ -117,6 +117,7 @@ Each one starts with a short interview. Prices, dates and connectors are checked
 | [`build-or-teach-quote`](skills/build-or-teach-quote/SKILL.md) | [`devis-projet-ou-formation`](skills-fr/devis-projet-ou-formation/SKILL.md) | Separates a finished tool, a skills transfer and a training course in the quote | A client says "build it in front of me so I can learn" |
 | [`monthly-post-review`](skills/monthly-post-review/SKILL.md) | [`bilan-mensuel-posts`](skills-fr/bilan-mensuel-posts/SKILL.md) | Reads a month of posts, business results first, then plans the next month | You publish without knowing what works |
 | [`one-month-learning-plan`](skills/one-month-learning-plan/SKILL.md) | [`un-mois-pour-apprendre`](skills-fr/un-mois-pour-apprendre/SKILL.md) | 20 to 30 minutes a day, few verified sources, weekly tests and a final proof | You want to learn or teach a subject in a month |
+| [`playable-lesson`](skills/playable-lesson/SKILL.md) | [`lecon-jouable`](skills-fr/lecon-jouable/SKILL.md) | Turns a topic into a 10-minute lesson to play: one goal, 5 exercises, explained corrections, a badge, for adults and for teenagers, with no personal data | A PDF or a slide deck is read but nothing is practised |
 
 ## Install
 
