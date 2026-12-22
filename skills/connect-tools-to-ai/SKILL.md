@@ -1,5 +1,5 @@
 ---
-name: connect-tools-to-claude
+name: connect-tools-to-ai
 description: "Choose the safest way to connect a piece of software to Claude or another agent (official connector, API, database, automation platform, export, screen control), then install, test and document it. Use when someone says \"our software cannot be connected to AI\"."
 ---
 

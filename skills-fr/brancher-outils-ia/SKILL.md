@@ -1,5 +1,5 @@
 ---
-name: brancher-outils-claude
+name: brancher-outils-ia
 description: "Choisir la façon la plus sûre de relier un logiciel à Claude ou à un agent (connecteur officiel, API, base de données, plateforme d'automatisation, export, contrôle de l'écran), puis installer, tester et documenter. À utiliser quand on entend « notre logiciel ne peut pas se connecter à l'IA »."
 ---
 
