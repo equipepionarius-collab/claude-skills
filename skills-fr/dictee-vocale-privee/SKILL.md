@@ -21,7 +21,7 @@ Poser les questions, puis attendre. Si l'utilisateur répond « vas-y », avance
 | Option | Pour qui | Limite |
 |---|---|---|
 | Celle du système | Essayer aujourd'hui sans payer | Vérifier si l'audio part sur un serveur |
-| Application libre et locale, comme [Handy](https://github.com/cjpais/Handy) (licence MIT, Windows, Mac, Linux) | Travail confidentiel, sans abonnement | Demande un ordinateur assez récent ; pas de réécriture automatique sans ajout |
+| Application libre et locale, comme [Handy](https://github.com/cjpais/Handy) (licence MIT, Windows, Mac, Linux) | Travail confidentiel, sans abonnement | Demande un ordinateur assez récent ; la correction par IA est une option à régler soi-même |
 | Application payante en ligne | Confort, réécriture, téléphone | L'audio ou le texte sort de l'ordinateur : lire les conditions |
 
 Vérifier la version, la licence et les langues sur la page officielle avant de recommander. Télécharger uniquement chez l'éditeur.
@@ -32,18 +32,18 @@ Commencer par un modèle petit ou moyen. Monter seulement si les erreurs gênent
 
 ## 3. Installer
 
-1. L'utilisateur télécharge, installe et autorise le micro.
+1. L'utilisateur télécharge et installe, puis autorise le micro et, sur Mac, l'accessibilité : sans elle, le texte ne se colle pas dans les autres applications.
 2. Choisir un raccourci qu'aucune autre application n'utilise.
 3. Essayer dans un fichier texte, puis dans la vraie application.
-4. Couper la conservation des enregistrements si elle ne sert pas.
+4. Regarder ce que garde l'historique (textes et enregistrements), et réduire ou couper cette conservation si le contenu est confidentiel.
 
 ## 4. Tester pour de vrai
 
-Dicter le même texte de 200 mots avec chaque option : noms, chiffres, mots de métier. Noter les erreurs, le temps de correction et le temps total. Comparer avec la frappe.
+Dicter le même texte de 200 mots avec chaque option : noms, chiffres, mots de métier. Noter les erreurs, le temps de correction et le temps total. Comparer avec la frappe et avec l'outil déjà utilisé. Si l'écart est faible, garder l'outil en place.
 
 ## 5. En faire une habitude
 
-- Une liste de 20 à 50 noms et termes à corriger.
+- Une liste de 20 à 50 noms et termes, à saisir dans le dictionnaire de l'application s'il existe.
 - Trois réflexes : dire la ponctuation si besoin, une idée à la fois, relire les chiffres.
 - Un prompt de correction : « Corrige l'orthographe et la ponctuation. N'ajoute, ne retire et ne reformule rien. Liste les mots dont tu doutes. »
 

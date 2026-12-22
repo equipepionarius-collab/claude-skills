@@ -38,16 +38,21 @@ Ce sont des exemples. Ne promettre que ce que ce client aura vraiment.
 
 Coût annuel = nombre de fois par an × temps à chaque fois × coût horaire chargé + erreurs + ventes perdues que l'on peut montrer.
 
-- Utiliser les chiffres du client et montrer le calcul.
-- Donner une version prudente et une version probable.
-- Comparer avec le prix complet : achat, coût mensuel, temps du client.
-- Si le gain ne couvre pas le prix, le dire et proposer plus petit.
+Ce coût n'est pas le gain. Gain annuel = coût annuel × part que l'offre supprime vraiment.
+
+- Utiliser les chiffres du client et montrer le calcul. S'ils manquent, laisser un blanc et préparer la question à lui poser.
+- Donner une version prudente et une version probable de cette part, avec la raison de chacune.
+- Dire si le gain est de l'argent qui rentre ou qui ne sort plus, ou seulement du temps libéré. Du temps libéré ne réduit pas une facture.
+- Comparer avec le prix complet de la première année : achat, coût mensuel, temps du client.
+- Si le gain prudent ne couvre pas le prix, le dire et proposer plus petit ou un essai.
+
+Exemple fictif : 40 demandes par semaine × 12 minutes × 46 semaines = 368 heures, soit 10 304 € à 28 € de l'heure. L'offre coûte 6 000 € la première année. Si elle supprime 40 % du travail, le gain est de 4 122 € : elle n'est pas rentable cette année-là. À 65 %, il est de 6 698 € : elle l'est tout juste.
 
 ## 3. Réécrire
 
 Dans l'ordre : sa situation en une phrase, ce qu'elle coûte, ce qui change, la preuve, le prix, la suite.
 
-- **Mail** : 90 mots, une question à la fin.
+- **Mail** : 90 mots, une question à la fin. Dans un premier mail, laisser le prix de côté, sauf s'il est demandé ou public.
 - **Devis** : un résumé de 5 lignes avant la partie technique.
 - **Page** : le changement dans le titre, l'outil beaucoup plus bas.
 - **Oral** : 3 phrases sans nom de marque ni d'outil.

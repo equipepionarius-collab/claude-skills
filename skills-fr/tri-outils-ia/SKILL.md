@@ -39,7 +39,11 @@ Ranger chaque outil par travail, pas par marque : réfléchir et écrire, constr
 - 5 à 7 : garder un an au plus, avec une chose à prouver.
 - 0 à 4 : arrêter, après avoir exporté les données.
 
-Un problème de données passe avant la note.
+Trois cas passent avant la note :
+
+- **Doublon** : quand deux outils font le même travail, n'en garder qu'un, même si les deux ont 8 ou plus. Comparer sur la même tâche réelle.
+- **Données** : 0 à ce critère, avec des données personnelles ou confidentielles dedans, veut dire suspendre l'usage tout de suite, puis chercher une réponse ou un remplaçant.
+- **Trop de licences** : si l'outil est bon mais peu de personnes s'en servent, réduire le nombre de licences au lieu d'arrêter.
 
 ## 3. Vérifier
 
@@ -51,7 +55,7 @@ Pour chaque arrêt : quoi exporter, qui est concerné, préavis, remplaçant, de
 
 ## Livrer
 
-1. La décision en 5 lignes, avec l'économie annuelle calculée sur les vraies factures.
+1. La décision en 5 lignes, avec l'économie annuelle calculée sur les vraies factures. Séparer ce qui est économisé dès maintenant et ce qui ne le sera qu'après la fin de l'engagement.
 2. La liste gardée : outil, travail, responsable, prix, renouvellement.
 3. La liste arrêtée, avec la raison.
 4. Un seul outil à tester, avec la question à laquelle il doit répondre.

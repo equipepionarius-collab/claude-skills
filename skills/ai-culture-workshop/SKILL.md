@@ -27,12 +27,18 @@ Ask one block per message and wait. If the user says "go", continue with assumpt
 | Time | Activity | Result |
 |---|---|---|
 | 15 min | One word each on AI, no debate | The starting mood |
-| 30 min | "AI or not?": sort 20 everyday cases | A shared definition |
+| 30 min | "AI or not?": sort 12 everyday cases, then discuss the 3 that divide | A shared definition |
 | 35 min | Map of a real task: AI helps, AI checks, human only | 3 uses to test |
 | 10 min | Break | |
-| 30 min | Dilemmas in small groups | Red lines |
+| 30 min | Dilemmas in small groups, 2 per table, then shared | Red lines |
 | 20 min | Data: green, orange, red | A first data rule |
 | 10 min | Vote and names | 3 actions with an owner and a date |
+
+For 2 h, keep the same order: 10, 25, 30, 5 for the break, 25, 15, 10 minutes. For 3 h: 15, 35, 45, 15 for the break, 35, 25, 10.
+
+Online: 2 h at most, a shared board, rooms of 4 to 5 people and one facilitator per room.
+
+The person who can approve the 3 actions is present for the vote. If not, write them as proposals, with the date of that person's answer.
 
 Tables of 5 to 7, one facilitator for 2 tables. For a large group, one table host each and a shared conclusion.
 
@@ -40,7 +46,7 @@ Tables of 5 to 7, one facilitator for 2 tables. For a large group, one table hos
 
 Write original cards using this team's jobs:
 
-- 20 cases for "AI or not?", with the answer and one sentence of explanation.
+- 12 cases for "AI or not?", plus 4 spare, with the answer and one sentence of explanation.
 - 8 dilemmas with no perfect answer: a pleasant but false reply, a candidate sorted by software, a confidential file pasted into a public tool, a colleague who hides their use.
 - 12 data cards from the team's daily work.
 - 5 "human only" cards left blank.

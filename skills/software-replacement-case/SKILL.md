@@ -34,13 +34,14 @@ Good candidates: forms, small registers, internal directories, booking of rooms 
 |---|---|---|
 | Licences and AI subscriptions | | |
 | Building and moving the data | | |
+| Months when both tools are paid for | | |
 | Hosting and backups | | |
 | Maintenance, hours per month | | |
 | Training and support | | |
 | Security and accessibility | | |
 | Exit | | |
 
-Count staff time at its real cost. Show the result with maintenance doubled: if the saving disappears, it is fragile.
+Count staff time at its real cost. Show the result with maintenance doubled. If the saving disappears, it is fragile: recommend one of the first two options below, or a limited trial, not a full replacement.
 
 ## 3. Compare four options
 
@@ -52,7 +53,7 @@ One function, 5 users, 4 weeks, both tools side by side. Decide the success crit
 
 ## 5. Go or no go
 
-Go only with: a named owner and a deputy, written documentation, tested backups, the data protection officer consulted if there is personal data, and an export in an open format.
+Go only with: a named owner and a deputy, written documentation, tested backups, a security check (access, rights, updates) by someone other than the person who built the tool, the data protection officer consulted if there is personal data, and an export in an open format.
 
 ## Deliver
 

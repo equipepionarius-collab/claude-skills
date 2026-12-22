@@ -1,5 +1,5 @@
 ---
-name: brancher-outils-claude
+name: brancher-outils-ia
 description: "Choisir la façon la plus sûre de relier un logiciel à Claude ou à un agent (connecteur officiel, API, base de données, plateforme d'automatisation, export, contrôle de l'écran), puis installer, tester et documenter. À utiliser quand on entend « notre logiciel ne peut pas se connecter à l'IA »."
 ---
 
@@ -21,7 +21,7 @@ Poser un bloc par message et attendre. Si l'utilisateur répond « vas-y », ava
 
 ## 1. Choisir le chemin
 
-Les vérifier dans cet ordre et s'arrêter au premier qui marche.
+Les vérifier dans cet ordre et s'arrêter au premier qui couvre tout le besoin, lecture et modification. Un connecteur peut lire sans pouvoir écrire : vérifier la liste de ses actions, pas seulement son existence.
 
 | Chemin | Quand | À surveiller |
 |---|---|---|
@@ -47,10 +47,10 @@ Ne proposer que ce qui sert au travail. Pour une équipe de bureau : mails, agen
 
 ## 4. Installer et tester
 
-1. Créer un compte dédié avec le moins de droits possible.
-2. Brancher en lecture seule.
+1. Choisir le compte. Pour un outil partagé (CRM, base, site) : un compte dédié avec le moins de droits possible. Pour ses propres mails ou son agenda : son compte, car le connecteur reprend les droits de la personne connectée.
+2. Brancher en lecture seule. Si le connecteur ne le propose pas, bloquer les actions d'écriture ou exiger un accord à chaque fois dans ses réglages.
 3. Poser 3 questions dont la réponse est déjà connue.
-4. Essayer une action interdite : elle doit échouer.
+4. Essayer une action interdite, sur une fiche fictive créée pour cela : elle doit échouer. Jamais sur une vraie fiche, au cas où elle réussirait.
 5. Autoriser l'écriture sur une fiche d'essai, puis élargir.
 
 L'utilisateur saisit lui-même les mots de passe et les clés. Ne jamais les demander dans la conversation.

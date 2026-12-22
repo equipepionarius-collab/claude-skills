@@ -31,7 +31,9 @@ Reprendre ce qui est déjà dans la conversation et les fichiers. Poser un bloc 
 | Demande la permission pour tout | Prudences floues ou accumulées | Lister les étapes qui ne demandent aucun accord |
 | En fait plus que demandé | Pas de périmètre | Dire ce qui doit rester inchangé |
 | Silence sur les tâches longues | Aucune nouvelle demandée | Demander une ligne d'avancement toutes les quelques étapes |
-| Lance trop d'aides | La délégation est encouragée | Dire quand une aide vaut son coût |
+| Invente un fait ou un chiffre | Rien n'est prévu quand l'information manque | Donner la source à utiliser et la phrase à écrire quand elle manque : « à compléter » |
+| Oublie une règle | Règle noyée, ou contredite ailleurs | Garder une seule version de la règle, à côté de l'étape concernée |
+| Lance trop de sous-agents | La délégation est encouragée | Dire quand un sous-agent vaut son coût |
 | Compte rendu difficile à lire | Écrit pour lui-même | Demander un texte qui se comprend seul, l'essentiel d'abord |
 | Lent sur les demandes simples | Effort trop haut | Baisser le réglage d'effort : écrire « réfléchis moins » n'est pas fiable |
 
@@ -54,7 +56,7 @@ Lister les règles en double, contradictoires ou dont la raison a disparu. Propo
 
 ## 4. Tester
 
-Essayer l'ancienne et la nouvelle version sur 3 cas réels : facile, habituel, difficile. Comparer avec la liste « terminé quand ». Changer une seule chose à la fois. Si la nouvelle version n'est pas meilleure, le dire.
+Essayer l'ancienne et la nouvelle version sur 3 cas réels : facile, habituel, difficile. Comparer avec la liste « terminé quand ». Lancer chaque essai dans une nouvelle conversation, sans historique : dans celle-ci, Claude connaît déjà la réponse attendue. Si ce n'est pas possible ici, donner les 3 essais à faire à l'utilisateur. Changer une seule chose à la fois. Si la nouvelle version n'est pas meilleure, le dire.
 
 ## Livrer
 

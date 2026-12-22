@@ -1,5 +1,5 @@
 ---
-name: connect-tools-to-claude
+name: connect-tools-to-ai
 description: "Choose the safest way to connect a piece of software to Claude or another agent (official connector, API, database, automation platform, export, screen control), then install, test and document it. Use when someone says \"our software cannot be connected to AI\"."
 ---
 
@@ -21,7 +21,7 @@ Ask one block per message and wait. If the user says "go", continue with assumpt
 
 ## 1. Choose the route
 
-Check them in this order and stop at the first that works.
+Check them in this order and stop at the first that covers the whole need, reading and changing. A connector may read without being able to write: check its list of actions, not only that it exists.
 
 | Route | When | Watch out for |
 |---|---|---|
@@ -47,10 +47,10 @@ Suggest only what the work needs. For an office team: mail, calendar, documents,
 
 ## 4. Install and test
 
-1. Create a dedicated account with the fewest rights possible.
-2. Connect in read-only mode.
+1. Choose the account. For a shared tool (CRM, database, website): a dedicated account with the fewest rights possible. For one's own mail or calendar: one's own account, because the connector takes on the rights of the person connected.
+2. Connect in read-only mode. If the connector does not offer it, block the write actions or require approval each time in its settings.
 3. Test 3 questions whose answer is already known.
-4. Test one forbidden action: it must fail.
+4. Test one forbidden action, on a dummy record created for it: it must fail. Never on a real record, in case it succeeds.
 5. Allow writing on one test record, then widen.
 
 The user types passwords and keys themselves. Never ask for them in the conversation.
