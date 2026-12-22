@@ -27,12 +27,18 @@ Poser un bloc par message et attendre. Si l'utilisateur répond « vas-y », ava
 | Durée | Activité | Résultat |
 |---|---|---|
 | 15 min | Un mot chacun sur l'IA, sans débat | L'ambiance de départ |
-| 30 min | « IA ou pas IA ? » : trier 20 cas du quotidien | Une définition commune |
+| 30 min | « IA ou pas IA ? » : trier 12 cas du quotidien, puis discuter les 3 qui divisent | Une définition commune |
 | 35 min | Carte d'une vraie tâche : l'IA aide, l'IA vérifie, humain seulement | 3 usages à tester |
 | 10 min | Pause | |
-| 30 min | Dilemmes en petits groupes | Les lignes rouges |
+| 30 min | Dilemmes en petits groupes, 2 par table, puis mise en commun | Les lignes rouges |
 | 20 min | Données : vert, orange, rouge | Une première règle sur les données |
 | 10 min | Vote et prénoms | 3 actions, un responsable, une date |
+
+En 2 h, garder le même ordre : 10, 25, 30, 5 de pause, 25, 15, 10 minutes. En 3 h : 15, 35, 45, 15 de pause, 35, 25, 10.
+
+En visio : 2 h au plus, un tableau partagé, des salles de 4 à 5 personnes et un animateur par salle.
+
+La personne qui peut valider les 3 actions est présente au vote. Sinon, les écrire comme des propositions, avec la date de sa réponse.
 
 Tables de 5 à 7 personnes, un animateur pour 2 tables. Pour un grand groupe, un hôte par table et une conclusion commune.
 
@@ -40,7 +46,7 @@ Tables de 5 à 7 personnes, un animateur pour 2 tables. Pour un grand groupe, un
 
 Écrire des cartes originales, avec les métiers de cette équipe :
 
-- 20 cas pour « IA ou pas IA ? », avec la réponse et une phrase d'explication.
+- 12 cas pour « IA ou pas IA ? », plus 4 de réserve, avec la réponse et une phrase d'explication.
 - 8 dilemmes sans réponse parfaite : une réponse agréable mais fausse, un candidat trié par un logiciel, un dossier confidentiel collé dans un outil public, un collègue qui cache son usage.
 - 12 cartes de données tirées du quotidien de l'équipe.
 - 5 cartes « humain seulement » laissées vides.

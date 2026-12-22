@@ -31,7 +31,9 @@ Reuse what is already in the conversation and files. Ask one block per message a
 | Asks permission for everything | Vague or piled-up cautions | List the steps that need no approval |
 | Does more than asked | No scope | Say what must stay unchanged |
 | Silent on long tasks | No update requested | Ask for a one-line update every few steps |
-| Starts too many helpers | Delegation is encouraged | Say when a helper is worth its cost |
+| Invents a fact or a figure | Nothing is planned for missing information | Give the source to use and the words to write when it is missing: "to be completed" |
+| Forgets a rule | Rule buried, or contradicted elsewhere | Keep one version of the rule, next to the step it concerns |
+| Starts too many subagents | Delegation is encouraged | Say when a subagent is worth its cost |
 | Report hard to read | Written for itself | Ask for a report that stands alone, key point first |
 | Slow on simple requests | Effort too high | Lower the effort setting: "think less" in the text is unreliable |
 
@@ -54,7 +56,7 @@ List every rule that is duplicated, contradictory, or whose reason has gone. Pro
 
 ## 4. Test
 
-Run the old and the new version on 3 real cases: easy, usual, awkward. Compare against the "finished when" list. Change one thing at a time. If the new version is not better, say so.
+Run the old and the new version on 3 real cases: easy, usual, awkward. Compare against the "finished when" list. Run each test in a new conversation with no history: in this one, Claude already knows the expected answer. If that is not possible here, give the user the 3 tests to run. Change one thing at a time. If the new version is not better, say so.
 
 ## Deliver
 

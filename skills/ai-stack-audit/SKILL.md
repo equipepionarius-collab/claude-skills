@@ -39,7 +39,11 @@ Sort each tool by job, not by brand: think and write, build, design, prospect, p
 - 5 to 7: keep one year at most, with one thing to prove.
 - 0 to 4: stop, after exporting the data.
 
-A data problem overrides the score.
+Three cases override the score:
+
+- **Overlap**: when two tools do the same job, keep only one, even if both score 8 or more. Compare them on the same real task.
+- **Data**: 0 on this criterion, with personal or confidential data inside, means suspending use at once, then finding an answer or a replacement.
+- **Too many seats**: if the tool is good but few people use it, cut the number of seats instead of stopping.
 
 ## 3. Check
 
@@ -51,7 +55,7 @@ For each stop: what to export, who is affected, notice period, replacement, last
 
 ## Deliver
 
-1. The decision in 5 lines, with the yearly saving calculated from real invoices.
+1. The decision in 5 lines, with the yearly saving calculated from real invoices. Separate what is saved now from what is saved only once the commitment ends.
 2. The kept list: tool, job, owner, price, renewal date.
 3. The stopped list with the reason.
 4. One tool to test at most, with the question it must answer.

@@ -5,7 +5,7 @@ description: "Take an AI agent from idea to reliable daily use in 15 steps and 3
 
 # Agent builder roadmap
 
-People often start with the tool. Start with the task: half of the ideas need a simple automation, not an agent.
+People often start with the tool. Start with the task: many ideas need a simple automation, not an agent.
 
 ## Start: the interview
 
@@ -42,7 +42,7 @@ Say it plainly when an agent is the wrong choice.
 4. Give it access to the right documents, with sources quoted.
 5. Connect one tool, read-only.
 
-**Gate 1**: 10 real cases, each result judged by the person who does the job.
+**Gate 1**: 10 real cases, without unnecessary personal data, each result judged by the person who does the job. Write the pass mark before the test. Starting point: 8 results out of 10 usable almost as they are, and no serious error. Below that, fix the instructions or the documents before level 2.
 
 ## Level 2. The agent
 
@@ -52,7 +52,7 @@ Say it plainly when an agent is the wrong choice.
 9. Make it plan and check its own work.
 10. Add a second agent only if one is measurably not enough.
 
-**Gate 2**: 30 cases, including empty, contradictory and hostile inputs. Record success, partial, failure.
+**Gate 2**: 30 cases, including empty, contradictory and hostile inputs. Record success, partial, failure. One forbidden action carried out, or one serious error left unflagged, blocks the gate. Stay cautious: zero failures in 30 cases does not rule out a real failure rate close to 10%.
 
 ## Level 3. Daily use
 

@@ -33,16 +33,17 @@ Un post ou une newsletter est une piste. La page officielle est la source.
 | Élément | Trouvé sur la page officielle ? |
 |---|---|
 | Dates d'ouverture et de clôture | |
-| Qui peut candidater | |
+| Qui peut candidater : entreprise ou personne, ancienneté, effectif | |
+| Qui est exclu, et ce que le titre interdit (usage commercial, par exemple) | |
 | Ce qui est donné : argent, label, accompagnement | |
 | Ce qui est demandé : rapport, données, temps, part à payer | |
 | Contact | |
 
-Écrire « à confirmer » pour ce qui manque. Sans page ni contact, ce n'est pas encore une occasion.
+Écrire « à confirmer » pour ce qui manque. Sans page ni contact, ce n'est pas encore une occasion. Si le site officiel bloque la lecture, donner le lien à l'utilisateur et écrire « non vérifié ».
 
 ## 3. Décider
 
-Noter sur 10 : conditions remplies 3, intérêt pour le but 3, chances 2, effort 2. Sous 6, abandonner. Une condition obligatoire non remplie met fin à la discussion.
+Noter sur 10 : conditions remplies 3, intérêt pour le but 3, chances 2, effort 2 (2 = peu de travail, 0 = très lourd). Sous 6, abandonner. Une condition obligatoire non remplie met fin à la discussion.
 
 ## 4. Préparer
 
@@ -54,7 +55,7 @@ Noter sur 10 : conditions remplies 3, intérêt pour le but 3, chances 2, effort
 
 ## Livrer
 
-5 occasions au plus, chacune avec le lien officiel, la date limite, la note, la prochaine étape et son jour. Puis un dossier complet ou un mail.
+5 occasions au plus, encore ouvertes ou sans date limite, chacune avec le lien officiel, la date limite, la note, la prochaine étape et son jour. À part, les programmes fermés à surveiller, avec la date de clôture passée. Puis un dossier complet ou un mail.
 
 ## Règles
 

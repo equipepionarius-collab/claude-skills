@@ -9,7 +9,7 @@ A view is a weak signal. Several weak signals from one suitable company deserve 
 
 ## Start: the interview
 
-Ask one block per message and wait. If the user says "go", continue with assumptions written at the top.
+Ask the questions, then wait. If the user says "go", continue with assumptions written at the top.
 
 1. Who is your ideal customer: sector, size, role, area?
 2. Paste or show this week's signals: viewers, companies in search appearances, reactions, comments, new followers.
@@ -18,19 +18,24 @@ Ask one block per message and wait. If the user says "go", continue with assumpt
 
 ## 1. Read the signals
 
+**First, without points**: every question or useful comment gets an answer, even from outside the target. Answer where the person wrote.
+
+**Then score only the companies that fit the ideal customer.** Add up the signals of the same company, counting each line once.
+
 | Signal | Points |
 |---|---|
 | Useful comment or private question | 5 |
-| Viewed the profile after a post on the subject | 3 |
+| Viewed the profile in the days after a post on the subject | 3 |
 | Reacted to several posts | 3 |
-| Viewed the profile once | 1 |
+| New follower | 2 |
+| Viewed the profile, unrelated to a post | 1 |
 | Company listed in search appearances | 1 |
 
-Add 3 if the company fits the ideal customer, 0 if not. LinkedIn's list of companies shows where the searchers work, not who they are or what they wanted. Do not guess a name from it.
+LinkedIn's list of companies shows where the searchers work, not who they are or what they wanted. Do not guess a name from it. The same goes for an anonymous viewer: never try to find out who it is. Depending on the LinkedIn plan, the list of viewers may be incomplete.
 
-- 8 or more: prepare a message.
-- 4 to 7: follow and react sincerely, no message.
-- Under 4: do nothing.
+- 5 or more, with an identified person: prepare a message.
+- 2 to 4: follow and react sincerely, no message.
+- Under 2: do nothing.
 
 ## 2. Find the right reason
 
@@ -43,7 +48,7 @@ Look for public, professional facts only: the company's news, job offers, a post
 - Never write "I saw that you viewed my profile".
 - Offer something useful before any appointment.
 
-Prepare one version for a comment, one for an invitation, one for a direct message.
+Prepare one version for a comment, one for an invitation, one for a direct message. An invitation note is much shorter than 60 words: aim for 200 characters including spaces, and check the limit LinkedIn shows.
 
 ## 4. Improve the profile
 

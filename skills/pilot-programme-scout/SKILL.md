@@ -33,16 +33,17 @@ A post or a newsletter is a lead. The official page is the source.
 | Item | Found on the official page? |
 |---|---|
 | Opening and closing dates | |
-| Who may apply | |
+| Who may apply: company or individual, age, headcount | |
+| Who is excluded, and what the title forbids (commercial use, for example) | |
 | What is given: money, label, support | |
 | What is asked: report, data, time, co-funding | |
 | Contact | |
 
-Mark what is missing "to be confirmed". No page and no contact: it is not an opportunity yet.
+Mark what is missing "to be confirmed". No page and no contact: it is not an opportunity yet. If the official site blocks reading, give the user the link and write "not checked".
 
 ## 3. Decide
 
-Score out of 10: eligibility 3, value for the aim 3, chances 2, effort 2. Under 6, drop it. A failed eligibility condition ends the discussion.
+Score out of 10: eligibility 3, value for the aim 3, chances 2, effort 2 (2 = little work, 0 = very heavy). Under 6, drop it. A failed eligibility condition ends the discussion.
 
 ## 4. Prepare
 
@@ -54,7 +55,7 @@ Score out of 10: eligibility 3, value for the aim 3, chances 2, effort 2. Under 
 
 ## Deliver
 
-At most 5 opportunities, each with the source link, the deadline, the score, the next step and its date. Then one full application or one email.
+At most 5 opportunities, still open or with no deadline, each with the source link, the deadline, the score, the next step and its date. Separately, closed programmes worth watching, with the date they closed. Then one full application or one email.
 
 ## Rules
 

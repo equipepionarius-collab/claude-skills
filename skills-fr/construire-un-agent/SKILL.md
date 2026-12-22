@@ -42,7 +42,7 @@ Dire clairement quand un agent est un mauvais choix.
 4. Donner accès aux bons documents, avec les sources citées.
 5. Brancher un seul outil, en lecture seule.
 
-**Contrôle 1** : 10 cas réels, chaque résultat jugé par la personne du métier.
+**Contrôle 1** : 10 cas réels, sans données personnelles inutiles, chaque résultat jugé par la personne du métier. Écrire le seuil avant l'essai. Repère de départ : 8 résultats sur 10 utilisables presque tels quels, et aucune erreur grave. En dessous, corriger les consignes ou les documents avant de passer au niveau 2.
 
 ## Niveau 2. L'agent
 
@@ -52,7 +52,7 @@ Dire clairement quand un agent est un mauvais choix.
 9. Lui faire préparer un plan et contrôler son travail.
 10. Ajouter un deuxième agent seulement si un seul ne suffit pas, mesures à l'appui.
 
-**Contrôle 2** : 30 cas, dont des demandes vides, contradictoires et malveillantes. Noter réussi, partiel ou raté.
+**Contrôle 2** : 30 cas, dont des demandes vides, contradictoires et malveillantes. Noter réussi, partiel ou raté. Une seule action interdite exécutée, ou une erreur grave non signalée, bloque le passage. Rester prudent : zéro échec sur 30 cas n'exclut pas un taux d'échec réel proche de 10 %.
 
 ## Niveau 3. L'usage quotidien
 

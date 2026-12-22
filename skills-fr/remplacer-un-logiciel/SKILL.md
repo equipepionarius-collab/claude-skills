@@ -34,13 +34,14 @@ Bons candidats : formulaires, petits registres, annuaires internes, réservation
 |---|---|---|
 | Licences et abonnements IA | | |
 | Construction et reprise des données | | |
+| Mois où l'on paie les deux outils | | |
 | Hébergement et sauvegardes | | |
 | Entretien, heures par mois | | |
 | Formation et assistance | | |
 | Sécurité et accessibilité | | |
 | Sortie | | |
 
-Compter le temps des agents ou des salariés à son vrai coût. Montrer aussi le résultat avec un entretien deux fois plus long : si l'économie disparaît, elle est fragile.
+Compter le temps des agents ou des salariés à son vrai coût. Montrer aussi le résultat avec un entretien deux fois plus long. Si l'économie disparaît, elle est fragile : recommander l'une des deux premières options ci-dessous, ou un essai limité, pas un remplacement complet.
 
 ## 3. Comparer quatre options
 
@@ -52,7 +53,7 @@ Une fonction, 5 utilisateurs, 4 semaines, les deux outils côte à côte. Fixer 
 
 ## 5. Décider
 
-Oui seulement avec : un responsable et un suppléant nommés, une documentation écrite, des sauvegardes testées, le délégué à la protection des données consulté s'il y a des données personnelles, et un export dans un format ouvert.
+Oui seulement avec : un responsable et un suppléant nommés, une documentation écrite, des sauvegardes testées, un contrôle de sécurité (accès, droits, mises à jour) fait par une autre personne que celle qui a construit l'outil, le délégué à la protection des données consulté s'il y a des données personnelles, et un export dans un format ouvert.
 
 ## Livrer
 

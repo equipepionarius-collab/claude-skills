@@ -18,19 +18,24 @@ Poser les questions, puis attendre. Si l'utilisateur répond « vas-y », avance
 
 ## 1. Lire les signaux
 
+**D'abord, sans points** : toute question ou tout commentaire utile reçoit une réponse, même hors cible. Répondre là où la personne a écrit.
+
+**Ensuite, noter seulement les entreprises qui correspondent au client idéal.** Additionner les signaux d'une même entreprise, chaque ligne comptant une seule fois.
+
 | Signal | Points |
 |---|---|
 | Commentaire utile ou question en privé | 5 |
-| Vue du profil après un post sur le sujet | 3 |
+| Vue du profil dans les jours qui suivent un post sur le sujet | 3 |
 | Réactions à plusieurs posts | 3 |
-| Une seule vue du profil | 1 |
+| Nouvel abonné | 2 |
+| Vue du profil, sans lien avec un post | 1 |
 | Entreprise citée dans les apparitions de recherche | 1 |
 
-Ajouter 3 si l'entreprise correspond au client idéal, 0 sinon. La liste d'entreprises de LinkedIn montre où travaillent les personnes qui cherchent, pas qui elles sont ni ce qu'elles voulaient. Ne pas en déduire un nom.
+La liste d'entreprises de LinkedIn montre où travaillent les personnes qui cherchent, pas qui elles sont ni ce qu'elles voulaient. Ne pas en déduire un nom. Même règle pour un visiteur anonyme : ne jamais chercher qui c'est. Selon la formule LinkedIn, la liste des visiteurs peut être incomplète.
 
-- 8 ou plus : préparer un message.
-- 4 à 7 : suivre et réagir sincèrement, sans message.
-- Moins de 4 : ne rien faire.
+- 5 ou plus, avec une personne identifiée : préparer un message.
+- 2 à 4 : suivre et réagir sincèrement, sans message.
+- Moins de 2 : ne rien faire.
 
 ## 2. Trouver la bonne raison
 
@@ -43,7 +48,7 @@ Chercher seulement des faits publics et professionnels : actualité de l'entrepr
 - Ne jamais écrire « j'ai vu que vous aviez consulté mon profil ».
 - Proposer quelque chose d'utile avant tout rendez-vous.
 
-Préparer une version pour un commentaire, une pour une invitation, une pour un message.
+Préparer une version pour un commentaire, une pour une invitation, une pour un message. La note d'invitation est bien plus courte que 60 mots : viser 200 caractères, espaces compris, et vérifier la limite affichée par LinkedIn.
 
 ## 4. Améliorer le profil
 
