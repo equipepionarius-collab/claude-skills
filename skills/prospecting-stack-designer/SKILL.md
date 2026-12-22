@@ -20,7 +20,8 @@ Reuse what is already known. Ask one block per message and wait. If the user say
 4. Which channel already works: referral, email, phone, LinkedIn, events?
 
 **Block 3. The limits**
-5. Budget, hours per week, country, who sends and who calls?
+5. Budget, hours per week, cost of one hour, country, who sends and who calls?
+6. Margin of an average sale, and how many meetings for one sale?
 
 ## 1. Draw the chain
 
@@ -38,15 +39,22 @@ Choose one tool per step, or none. Check price and terms on the publisher's site
 
 ## 2. Check the law and the rules
 
-Rules differ by country and change: check the data protection authority's current page. In France, business email prospecting is generally possible without prior consent if the message relates to the person's job, they are informed about the use of their data, and they can object easily. Private addresses follow stricter rules. Many platforms, LinkedIn included, restrict automated collection and automated messages: read their terms.
+Rules differ by country and change: check the data protection authority's current page. In France, business email prospecting is generally possible without prior consent if the message relates to the person's job, they are informed about the use of their data, and they can object easily and free of charge in every message. Generic company addresses (contact@, info@) fall outside these rules according to the CNIL. Source: [CNIL, email prospecting, in French](https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique). Private addresses follow stricter rules. Many platforms, LinkedIn included, restrict automated collection and automated messages: read their terms.
 
 ## 3. Calculate
 
-Cost per meeting = (tools + hours × hourly cost) ÷ meetings held. Compare with the margin of an average sale. Show the cautious version.
+- Cost per meeting = (tools + hours × hourly cost) ÷ meetings held.
+- Cost per client = cost per meeting × meetings needed for one sale. This is the only figure to compare with the margin of a sale.
+
+Fictional example: €60 of tools and 20 h at €50 make €1,060. With 2 meetings held, €530 per meeting. At one sale for 5 meetings, €2,650 per client. With no meeting at all, cost per meeting does not exist: write down the total spent.
+
+Show the cautious version. If the user does not know their rates, write the assumption and correct it after the test.
 
 ## 4. Test for two weeks
 
 One target, one signal, 30 companies, one channel, two messages. Decide before starting what counts as success. Then keep, change one thing, or stop.
+
+Thirty companies are enough to tune the chain, not to judge it. Even if 5% of contacts lead to a meeting, there is about a one in five chance of getting none out of 30. After two weeks, look at replies, objections and time spent. Wait for about a hundred contacts before concluding that a channel does not work.
 
 ## Deliver
 

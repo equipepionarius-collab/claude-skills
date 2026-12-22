@@ -15,10 +15,11 @@ Ask one block per message and wait. If the user says "go", continue with assumpt
 1. What did they ask for, in their words?
 2. In 6 months, who should be able to change the tool: you, them, both?
 3. Who would learn, from what level, with how many free hours?
+4. For what date, and with what budget, even a rough one?
 
 **Block 2. The provider**
-4. Your day rate, what you deliver, what you never do?
-5. Is the training part delivered by an organisation able to provide the documents the client needs for funding?
+5. Your day rate, what you deliver, what you never do?
+6. Is the training part delivered by an organisation able to provide the documents the client needs for funding?
 
 ## 1. Recognise the need
 
@@ -27,7 +28,7 @@ Ask one block per message and wait. If the user says "go", continue with assumpt
 | "I want it to work by March" | Project |
 | "I want to be able to do it again" | Training |
 | "Show me while you work" | Project and transfer |
-| "We will see as we go" | Nothing yet: start with scoping |
+| "We will see as we go" | Nothing yet: first sell a short, paid scoping |
 
 Ask one question to decide: "If the tool works but you cannot change it, is that a success?"
 
@@ -39,6 +40,22 @@ Ask one question to decide: "If the tool works but you cannot change it, is that
 
 **C. Training.** The client builds a small real case. The result is their ability, not a finished tool. Goal, programme, assessment.
 
+### Count the transfer time
+
+Transfer time = sessions × (length + preparation and follow-up) + time lost by building in front of someone. Ask the provider for their own durations. If they have none, write an assumption and correct it after the first session.
+
+Fictional example, at €900 before tax per 7-hour day:
+
+| Line | A. Project | B. Project and transfer |
+|---|---|---|
+| Scoping | 1 day | 1 day |
+| Build and tests | 5 days | 5 days |
+| Handover and guide | 0.5 day | 0.5 day |
+| Transfer: 4 sessions of 2 h, plus 1 h 15 around each | | 13 h, or 1.86 days rounded to 2 |
+| Total before tax | €5,850 | €7,650 |
+
+Offer C is calculated separately: teaching days, preparation, assessment, number of learners.
+
 ## 3. Write the quote
 
 - Separate lines for scoping, build, transfer, training, support.
@@ -47,13 +64,21 @@ Ask one question to decide: "If the tool works but you cannot change it, is that
 - What happens if the learner is absent or the access is late.
 - Validity, payment, and the point at which a new request becomes a new quote.
 
+Before writing the word "training", check the local rules. In France: the provider has a training activity declaration, it is Qualiopi-certified if an OPCO or a public fund pays, and the VAT on each line is right. A project and a training action do not always follow the same rules.
+
 Have the terms checked by a professional, and tax treatment and training funding by an accountant or the funding body.
 
 ## 4. Explain the difference
 
 Prepare 3 sentences for the client, without jargon, and one table: result, time, price, autonomy after 6 months.
 
+## Deliver
+
+The need in one sentence, the recommended offer and why, the quote line by line, the comparison table, the 3 sentences for the client, and the list of points to have checked.
+
 ## Rules
+
+- No invented price: without a given rate, deliver the durations and leave the price empty.
 
 - Recommend the smallest offer that meets the need.
 - No promise of autonomy without practice time.
