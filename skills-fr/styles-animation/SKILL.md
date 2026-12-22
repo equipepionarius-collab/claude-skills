@@ -41,7 +41,7 @@ Proposer 2 styles avec une raison chacun, puis 1 choix final.
 | Néon | Fond presque noir, trait lumineux avec halo, allumage progressif, sans clignoter |
 | Papier découpé | Aplats, ombre portée courte, bords un peu irréguliers, couches qui glissent |
 | Isométrique | Angles de 30°, aucune perspective, 3 teintes par volume (dessus, gauche, droite) |
-| Plan technique | Fond bleu uni, quadrillage, traits fins qui se dessinent, cotes |
+| Plan technique | Fond bleu uni, quadrillage, traits fins qui se dessinent, lignes de cote sans chiffre (sauf vraie mesure) |
 | Caméra thermique | Dégradé du froid au chaud, contours flous, échelle visible |
 | Dessin animé | Contour net, 2 tons par couleur, gestes un peu exagérés |
 | Terminal ASCII | Police à chasse fixe, une couleur, texte qui s'écrit |
@@ -52,16 +52,16 @@ Proposer 2 styles avec une raison chacun, puis 1 choix final.
 
 - **Scène** : lieu, objet principal, ce qui change.
 - **Aspect** : matière, lumière, contour, couleurs de la marque.
-- **Mouvement** : 3 mouvements au plus, avec leur durée. Départ et arrivée en douceur.
-- **Texte** : 6 mots par écran, lisibles au moins 2 secondes, très contrastés avec le fond (rapport de 4,5 au moins). Si les couleurs de la marque ne le permettent pas, poser le texte sur une bande unie.
+- **Mouvement** : 3 familles de mouvements au plus, avec leur durée. Dix feuilles qui tombent comptent pour une seule. Départ et arrivée en douceur.
+- **Texte** : un titre de 6 mots par écran, sans compter le nom de la marque ni les étiquettes du dessin, lisibles au moins 2 secondes, très contrastés avec le fond (rapport de 4,5 au moins). Si les couleurs de la marque ne le permettent pas, poser le texte sur une bande unie.
 - **Son** : ou une version qui marche en silence.
-- **Fin** : 1 seconde fixe, avec le nom.
+- **Fin** : 1 seconde fixe, avec le nom. Exporter cette image finale comme couverture : la première image est souvent presque vide.
 
-En code, ajouter la taille, le nombre d'images par seconde, une version à mouvement réduit et aucun clignotement. Avec un générateur, décrire une seule action par plan et garder la même fiche de personnage partout.
+En code, ajouter la taille, le nombre d'images par seconde, une version à mouvement réduit et aucun clignotement. Pour obtenir une vidéo : écrire une fonction `render(t)` qui dessine l'image à l'instant t, capturer image par image, puis assembler en MP4 H.264 à 30 images par seconde, avec les polices intégrées au fichier. Avec un générateur, décrire une seule action par plan et garder la même fiche de personnage partout.
 
 ## 3. Tester
 
-Faire d'abord 3 secondes : une seule scène, un seul mouvement d'environ 1 seconde, puis 2 secondes de texte lisible. L'image fixe de fin est comprise dans ces 2 secondes. Regarder sur un téléphone, en taille normale, sans le son. Quelqu'un peut-il dire le message ? Sinon, simplifier la scène avant d'améliorer l'aspect.
+Faire d'abord 3 secondes : une seule scène, le titre en place vers 0,6 seconde et gardé jusqu'au bout, tous les mouvements finis à 2 secondes, puis 1 seconde fixe. Regarder sur un téléphone, en taille normale, sans le son. Quelqu'un peut-il dire le message ? Sinon, simplifier la scène avant d'améliorer l'aspect.
 
 ## 4. Garder
 
