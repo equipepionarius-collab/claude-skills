@@ -9,7 +9,7 @@ This skill produces. To choose a month of topics first, use a reels planner.
 
 A batch made overnight is only useful if the videos are worth watching. Start with 3, not 30.
 
-**Say from the start what is possible here.** With a code environment (Claude Code, or a session that runs commands): scripts, animations, editing and checks. In a plain conversation: topics, scripts, a shot list and a checklist; editing happens in the user's own tool. Voice always needs a recording or a service chosen by the user.
+**Say from the start what is possible here.** With a code environment (Claude Code, or a session that runs commands): scripts, animations, editing and checks. In a plain conversation: topics, scripts, a shot list and a checklist; editing happens in the user's own tool. With a connected video tool such as Canva: the video can also be generated here, as short clips. First check the length, format and plan limits, say that generation uses them up, wait for approval, then make a single one before the batch. With neither a code environment nor a video tool, say so and do not promise a video. Voice always needs a recording or a service chosen by the user.
 
 ## Start: the interview
 
