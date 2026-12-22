@@ -9,7 +9,7 @@ Ce skill produit. Pour choisir d'abord un mois de sujets, utiliser `planificateu
 
 Une série faite en une nuit ne sert que si les vidéos méritent d'être regardées. Commencer par 3, pas par 30.
 
-**Dire dès le départ ce qui est possible ici.** Avec un environnement de code (Claude Code, ou une session qui exécute des commandes) : scripts, animations, montage et contrôles. Dans une simple conversation : sujets, scripts, découpage plan par plan et liste de contrôle ; le montage se fait dans l'outil de l'utilisateur. La voix demande toujours un enregistrement ou un service choisi par l'utilisateur.
+**Dire dès le départ ce qui est possible ici.** Avec un environnement de code (Claude Code, ou une session qui exécute des commandes) : scripts, animations, montage et contrôles. Dans une simple conversation : sujets, scripts, découpage plan par plan et liste de contrôle ; le montage se fait dans l'outil de l'utilisateur. Avec un outil vidéo connecté, comme Canva : la vidéo peut aussi être générée ici, en clips courts. Vérifier d'abord la durée, le format et les limites de l'abonnement, annoncer que la génération les consomme, attendre l'accord, puis en faire une seule avant la série. Sans environnement de code ni outil vidéo, le dire et ne pas promettre de vidéo. La voix demande toujours un enregistrement ou un service choisi par l'utilisateur.
 
 ## Démarrage : l'entretien
 
