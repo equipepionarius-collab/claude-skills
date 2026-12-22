@@ -31,6 +31,15 @@ English versions live in [`skills/`](skills). French versions live in [`skills-f
 | [`prospect-hunter`](skills/prospect-hunter/SKILL.md) | One agent instead of three: studies the sector, the competitors and live interest signals, then returns a scored prospect list with a drafted message for each person | You want to contact people who already care about your subject, not a cold list |
 | [`accounting-firm-assistant`](skills/accounting-firm-assistant/SKILL.md) | For accounting firms in France: finds missing documents, proposes bank reconciliations, drafts client reminders and prepares the year-end meeting, from Pennylane, Qonto, MyUnisoft, Agicap or plain exports. Every entry waits for human approval (French: [`assistant-cabinet-comptable`](skills-fr/assistant-cabinet-comptable/SKILL.md)) | Closing season is coming and the team spends its days chasing receipts |
 | [`research-phd-assistant`](skills/research-phd-assistant/SKILL.md) | Interviews you, then helps with the research question, Scopus and Web of Science search strings, Zotero, IMRaD outline, journal choice and replies to reviewers, with a verification status on every reference | You are writing a thesis or a paper and cannot afford an invented citation |
+| [`linkedin-profile`](skills/linkedin-profile/SKILL.md) | Interviews you in 4 blocks, then rewrites your LinkedIn headline, About section and past roles as case studies, with no invented proof | Your profile reads like a CV instead of a reason to hire you |
+| [`obviously-awesome-positioning`](skills/obviously-awesome-positioning/SKILL.md) | April Dunford's positioning method: best-fit customers, real alternatives, unique value, market category, one positioning statement | Your offer is vague, easy to copy or hard to sell |
+| [`storybrand-messaging`](skills/storybrand-messaging/SKILL.md) | Donald Miller's 7-part StoryBrand framework: a BrandScript, a one-liner and a homepage rewritten top to bottom | Your site talks about you instead of your customer |
+| [`contagious-stepps`](skills/contagious-stepps/SKILL.md) | Jonah Berger's six STEPPS levers, scored on your offer, with the 3 best campaign ideas developed | You want attention without an ad budget |
+| [`made-to-stick`](skills/made-to-stick/SKILL.md) | Chip and Dan Heath's six principles to make a message, pitch or course memorable | Your message is right but people forget it |
+| [`scorecard-marketing`](skills/scorecard-marketing/SKILL.md) | Daniel Priestley's scorecard quiz: questions, scoring, qualifying questions and results copy | Your "10 tips" PDF brings emails, not buyers |
+| [`predictable-revenue-outbound`](skills/predictable-revenue-outbound/SKILL.md) | Aaron Ross and Marylou Tyler's referral cold email ("who is the right person?"), follow-ups and weekly tracking | Your cold emails pitch and get no reply |
+| [`100m-offers`](skills/100m-offers/SKILL.md) | Alex Hormozi's value equation and offer stack: obstacles turned into solutions, bonuses, guarantee, name | You are tempted to cut your price |
+| [`anti-default`](skills/anti-default/SKILL.md) | Names the obvious AI pick, then moves away from it using what is specific to your case | Output feels generic or "typical AI" |
 
 ### Sales and daily work
 
@@ -120,6 +129,17 @@ Use brand-visual-content-machine to build my visual content machine
 Use carousel-copywriter to turn this article into a 7-page LinkedIn carousel: [paste]
 ```
 
+## Skills from other creators worth a look
+
+We checked these public skills (December 2026) but do not copy them here, because they ship scripts or code. Install them from their authors and run `skill-security-check` first.
+
+| Skill | What it does | License |
+|---|---|---|
+| [mankidev/antialgorithm](https://github.com/mankidev/antialgorithm) | Pushes Claude away from the safe, average pick (our `anti-default` is a script-free adaptation) | MIT |
+| [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | Builds scroll-driven, cinematic one-page websites | MIT for the skill; library files under their own terms |
+| [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize) | Turns "explain how X works" into an interactive 3D cutaway lesson | MIT |
+| [danielwh2/sprite-stacking](https://github.com/danielwh2/sprite-stacking) | Builds 3D-looking pixel sprites from flat slices, for games | MIT |
+
 ## How these skills behave
 
 - **Real research, never memory.** They search Google, Reddit and Quora live, and they say "not measured" instead of guessing.
@@ -129,7 +149,7 @@ Use carousel-copywriter to turn this article into a 7-page LinkedIn carousel: [p
 
 ## Credits
 
-`seo-content` adapts `blog-refresher`, `seo-title-optimization` and `customer-journey` from [Illyism/seo-skills](https://github.com/Illyism/seo-skills) (MIT). `seo-geo-audit` draws on [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo), [Auriti-Labs/geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill) and [every-app/open-seo](https://github.com/every-app/open-seo) (MIT). `decision-council` draws on the LLM Council method (Andrej Karpathy, adapted by Ole Lehmann) and [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) (MIT). `skill-security-check` follows the attack categories of [NVIDIA/SkillSpector](https://github.com/NVIDIA/skillspector) (Apache-2.0).
+The book-based skills (`obviously-awesome-positioning`, `storybrand-messaging`, `contagious-stepps`, `made-to-stick`, `scorecard-marketing`, `predictable-revenue-outbound`, `100m-offers`) summarize public frameworks in our own words and credit their authors; they do not replace the books. `anti-default` adapts [mankidev/antialgorithm](https://github.com/mankidev/antialgorithm) (MIT). `seo-content` adapts `blog-refresher`, `seo-title-optimization` and `customer-journey` from [Illyism/seo-skills](https://github.com/Illyism/seo-skills) (MIT). `seo-geo-audit` draws on [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo), [Auriti-Labs/geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill) and [every-app/open-seo](https://github.com/every-app/open-seo) (MIT). `decision-council` draws on the LLM Council method (Andrej Karpathy, adapted by Ole Lehmann) and [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) (MIT). `skill-security-check` follows the attack categories of [NVIDIA/SkillSpector](https://github.com/NVIDIA/skillspector) (Apache-2.0).
 
 ## License
 

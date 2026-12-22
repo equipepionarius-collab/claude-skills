@@ -1,6 +1,6 @@
 {
   "name": "pionarius-skills",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "description": "SEO, GEO, WordPress content, on-brand visual content, short videos, business decisions, sales, finance, project management, HR, compliance and skill-security skills for Claude Code and Claude.",
   "author": {
     "name": "Pionarius",
@@ -40,6 +40,10 @@
     "finance",
     "budgeting",
     "cash-flow",
-    "cfo"
+    "cfo",
+    "positioning",
+    "copywriting",
+    "linkedin",
+    "lead-generation"
   ]
 }
