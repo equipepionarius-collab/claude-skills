@@ -153,6 +153,21 @@ Use brand-visual-content-machine to build my visual content machine
 Use carousel-copywriter to turn this article into a 7-page LinkedIn carousel: [paste]
 ```
 
+### Agence de communication (français)
+
+Huit skills en français, prêts à importer dans Claude ou à coller dans les instructions d'un projet ChatGPT. Chaque archive contient un seul `SKILL.md`.
+
+| Skill | À quoi il sert | Archive |
+|---|---|---|
+| [`edito-du-mois`](skills-fr/edito-du-mois/SKILL.md) | Prépare le planning éditorial du mois d'un client, dans son ton | [zip](telechargements/edito-du-mois.zip) |
+| [`bilan-mensuel-posts`](skills-fr/bilan-mensuel-posts/SKILL.md) | Fait le bilan des posts du mois et décide quoi répéter, changer ou arrêter | [zip](telechargements/bilan-mensuel-posts.zip) |
+| [`humaniser`](skills-fr/humaniser/SKILL.md) | Relit un texte écrit avec l'IA et retire le remplissage | [zip](telechargements/humaniser.zip) |
+| [`fiche-de-marque`](skills-fr/fiche-de-marque/SKILL.md) | Écrit la fiche de marque que tous les outils suivent | [zip](telechargements/fiche-de-marque.zip) |
+| [`brief-visuel-post`](skills-fr/brief-visuel-post/SKILL.md) | Prépare le brief du visuel pour le graphiste | [zip](telechargements/brief-visuel-post.zip) |
+| [`redacteur-carrousel`](skills-fr/redacteur-carrousel/SKILL.md) | Transforme un texte en script de carrousel | [zip](telechargements/redacteur-carrousel.zip) |
+| [`planificateur-reels`](skills-fr/planificateur-reels/SKILL.md) | Planifie un mois de vidéos courtes | [zip](telechargements/planificateur-reels.zip) |
+| [`verif-skill-securite`](skills-fr/verif-skill-securite/SKILL.md) | Contrôle un skill trouvé en ligne avant de l'installer | [zip](telechargements/verif-skill-securite.zip) |
+
 ## Skills from other creators worth a look
 
 We checked these public skills (December 2026) but do not copy them here, because they ship scripts or code. Install them from their authors and run `skill-security-check` first.
